@@ -1,0 +1,69 @@
+name: Package B2 preview
+on:
+  push:
+    branches: [package-b2]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.2'
+          bundler-cache: true
+      - run: bundle exec jekyll build
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Render and check responsive pages
+        run: |
+          npm install --prefix "$RUNNER_TEMP/aqua-test" playwright
+          "$RUNNER_TEMP/aqua-test/node_modules/.bin/playwright" install --with-deps chromium
+          python3 -m http.server 8765 -d _site >/tmp/aqua-server.log 2>&1 &
+          mkdir -p screenshots
+          node <<'JS'
+          const {chromium} = require(process.env.RUNNER_TEMP + '/aqua-test/node_modules/playwright');
+          const fs = require('node:fs');
+          const path = require('node:path');
+          const files = fs.readdirSync('_site', {recursive:true}).filter(x => x.endsWith('index.html'));
+          (async () => {
+            const browser = await chromium.launch();
+            const defects = [];
+            for (const width of [1440,1024,768,390,320]) {
+              const page = await browser.newPage({viewport:{width,height:960}});
+              await page.route('https://www.googletagmanager.com/**',r=>r.abort());
+              for (const file of files) {
+                const url = 'http://localhost:8765/' + file.replace(/index\.html$/, '');
+                await page.goto(url); await page.evaluate(()=>document.fonts.ready);
+                if (await page.locator('#aqua-analytics-reject').isVisible()) await page.locator('#aqua-analytics-reject').click();
+                const result = await page.evaluate(() => ({
+                  overflow: document.documentElement.scrollWidth > innerWidth + 2,
+                  nav: getComputedStyle(document.querySelector('.site-nav')).display !== 'none',
+                  badImages: [...document.images].filter(el=>el.complete && !el.naturalWidth).map(el=>el.src),
+                  map: (()=>{const el=document.querySelector('.expedition-map__frame');return el?Math.abs(el.clientWidth/el.clientHeight-4378.13/2434.94)<.03:true})()
+                }));
+                if(result.overflow || result.nav !== (width>720) || result.badImages.length || !result.map) defects.push({width,file,...result});
+                if (width===390) {
+                  await page.locator('.nav-toggle').click();
+                  if (!(await page.locator('#primary-nav').isVisible())) defects.push({file,width,menu:'did not open'});
+                  await page.locator('.nav-toggle').click();
+                }
+                if (width===1440 || width===390) await page.screenshot({path:'screenshots/'+file.replaceAll('/','-').replace('.html','')+'-'+width+'.png',fullPage:true});
+              }
+              await page.close();
+            }
+            await browser.close();
+            console.log(JSON.stringify({pages:files.length,viewports:5,defects},null,2));
+            if(defects.length) process.exitCode=1;
+          })().catch(err=>{console.error(err);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: package-b2-preview
+          path: |
+            _site
+            screenshots

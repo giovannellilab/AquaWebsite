@@ -19,7 +19,7 @@ description: The scientific basis for AQUA's work on microbial hydrogen oxidatio
   {% if page.hero_image and page.hero_image != '' %}
     {% include page-feature.html %}
   {% else %}
-    <div class="vision-motif" aria-hidden="true"><div class="planet"></div><div class="moon moon--yellow"></div><div class="ocean"></div></div>
+    <figure class="vision-motif"><img src="{{ '/assets/img/posters/escape.svg' | relative_url }}" alt="Conceptual poster illustration of hydrogen escaping above a water world."></figure>
   {% endif %}
 </section>
 
@@ -59,3 +59,4 @@ description: The scientific basis for AQUA's work on microbial hydrogen oxidatio
     atmospheric escape modelling, and cross-scale integration.
   </p>
 </section>
+

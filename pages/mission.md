@@ -15,6 +15,7 @@ description: AQUA mission placeholder.
   {% if page.hero_image and page.hero_image != '' %}
     {% include page-feature.html %}
   {% else %}
-    <div class="vision-motif" aria-hidden="true"><div class="planet"></div><div class="moon moon--yellow"></div><div class="ocean"></div></div>
+    <figure class="vision-motif"><img src="{{ '/assets/img/posters/planet-water.svg' | relative_url }}" alt="Conceptual poster of a water world and a rocky shoreline."></figure>
   {% endif %}
 </section>
+

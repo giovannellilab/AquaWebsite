@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 760">
+<title>Imagined water world, a screen-print style conceptual illustration</title>
+<defs>
+ <clipPath id="disc"><circle cx="505" cy="454" r="385"/></clipPath>
+ <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#05263B"/></pattern>
+ <pattern id="lines" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M0 0V10" stroke="#05263B" stroke-width="2"/></pattern>
+ <filter id="cloud" x="0" y="0" width="100%" height="100%">
+  <feTurbulence type="fractalNoise" baseFrequency=".009 .024" numOctaves="5" seed="12" result="n"/>
+  <feColorMatrix in="n" type="matrix" values="0 0 0 0 .976  0 0 0 0 .953  0 0 0 0 .898  8 0 0 0 -3.9"/>
+  <feComponentTransfer><feFuncA type="discrete" tableValues="0 0 0 0 1 1"/></feComponentTransfer>
+ </filter>
+ <filter id="grain"><feTurbulence baseFrequency=".68" numOctaves="2" seed="8" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 .02 0 0 0 0 .15 0 0 0 0 .23 0 0 0 .55 0"/></filter>
+</defs>
+<!-- A geometric sun and the three dark stripes act as the second printing plate. -->
+<path fill="#05263B" d="M320 0h38v300h-38zm72 0h38v300h-38zm72 0h38v300h-38z"/>
+<circle cx="420" cy="136" r="122" fill="#FBB43C"/>
+<circle cx="420" cy="136" r="122" fill="url(#dots)" opacity=".15"/>
+<g clip-path="url(#disc)">
+ <circle cx="505" cy="454" r="385" fill="#237E96"/>
+ <path d="M92 356Q143 132 358 83Q626 12 770 175Q568 78 372 166T92 356Z" fill="#F9F3E5"/>
+ <path d="M368 79Q685 34 864 278L853 560Q738 405 673 342T368 79Z" fill="#84C3C5"/>
+ <path d="M130 360 Q210 137 405 164 Q525 171 512 251 Q493 316 386 286 Q305 262 358 203 Q240 213 222 307 Q204 393 343 391 Q485 394 581 322 Q681 248 762 310 Q839 375 810 449 Q755 372 663 409 Q523 480 393 449 Q211 424 130 360Z" fill="#F9F3E5"/>
+ <path d="M162 414Q296 520 422 481T690 432Q799 394 876 530L870 590Q762 479 676 512T388 558Q260 553 162 414Z" fill="#84C3C5"/>
+ <path d="M240 132Q130 255 148 416Q181 588 384 738L237 740Q56 572 109 316Q145 210 240 132Z" fill="#F9F3E5"/>
+ <rect width="850" height="760" filter="url(#cloud)" opacity=".88"/>
+ <path d="M575 91Q865 143 891 440T630 823Q818 671 786 481T575 91Z" fill="url(#lines)" opacity=".65"/>
+ <!-- Dark shore: a single continuous cut, not a diagram or stock landscape. -->
+ <path d="M0 522 87 516 161 527 225 514 309 523 379 516 450 493 478 487 509 452 535 459 574 418 593 433 623 383 652 392 679 340 696 361 738 302 756 319 792 253 815 265 850 209V760H0Z" fill="#05263B"/>
+ <path d="M435 516 508 465 535 470 573 432 596 453 625 401 650 414 678 359 694 384 738 321 755 346 791 270 809 294 849 228 825 333 788 354 807 379 734 426 747 441 661 474 668 499 583 527 602 550 495 560Z" fill="#237E96"/>
+ <path d="M625 401 599 472 631 451 652 414 643 475 678 436 738 321 702 421 752 371 792 270 771 359 812 310 849 228 827 342 769 421 790 418 703 488 725 479 628 540 641 509 545 554 574 515 510 538Z" fill="#05263B"/>
+ <path d="M738 321 709 375 691 401 707 368 M791 270 774 308 760 342 M625 401 612 433 580 474 M679 359 659 409 630 441 M850 228 827 284 813 307" stroke="#84C3C5" stroke-width="4" fill="none"/>
+ <path d="M0 536Q139 514 255 543T474 537Q415 568 315 567T90 578L0 567ZM0 605Q108 570 213 606T451 601Q537 584 590 551Q558 620 440 640T196 633Q87 621 0 648Z" fill="#237E96"/>
+ <path d="M0 563Q82 546 150 562T257 569Q197 580 133 573T0 582ZM133 620Q189 590 239 613T339 614Q314 626 260 630T133 620ZM31 680Q175 649 240 666T354 672Q279 687 201 681T31 696ZM325 650Q421 643 490 600Q518 578 555 553L542 584 580 574 548 598 590 596 532 623 454 644Z" fill="#F9F3E5"/>
+ <path d="M0 719Q118 686 252 718T484 709L443 735 346 725 274 747 189 730 0 749Z" fill="#237E96"/>
+ <path d="M506 760 534 720 567 726 596 673 620 691 664 640 686 662 745 610 778 628 850 571V760Z" fill="#05263B"/>
+ <path d="M534 720 573 735 596 673 610 732 664 640 679 701 745 610 746 681 850 571 820 679 746 732 675 732 618 760Z" fill="#237E96"/>
+ <path d="M0 0H850V760H0Z" filter="url(#grain)" opacity=".17"/>
+</g>
+</svg>

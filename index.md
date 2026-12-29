@@ -8,38 +8,20 @@ description: AQUA investigates how microbial hydrogen oxidation modulates hydrog
 <section class="hero hero--poster">
   <div class="hero__content">
     <p class="eyebrow">ERC-funded planetary microbiology</p>
-    <h1>
-      <span>Planets</span>
-      <span>have a</span>
-      <span>water</span>
-      <span>problem.</span>
-    </h1>
+    <h1><span class="hero__project">AQUA</span><span class="hero__headline">Planets have a<br><em>water problem.</em></span></h1>
     <p class="tagline">Microbes might be part of the solution. Or at least part of the accounting, which is usually where nature hides the knife.</p>
     <div class="hero__actions" aria-label="Featured site sections">
       <a class="button button--primary" href="{{ '/science/' | relative_url }}">Read the science</a>
       <a class="button button--ghost" href="{{ '/expeditions/' | relative_url }}">Follow the fieldwork</a>
     </div>
-    <aside class="hero__ribbon">
-      <strong>Possibly a bad idea.</strong>
-      <span>Definitely worth testing.</span>
-    </aside>
   </div>
-
-  <div class="hero__visual" aria-label="Placeholder illustration: planet, ocean, subsurface hydrogen, and microbial life">
-    <div class="planet" aria-hidden="true"></div>
-    <div class="moon moon--yellow" aria-hidden="true"></div>
-    <div class="moon moon--red" aria-hidden="true"></div>
-    <div class="ocean" aria-hidden="true"></div>
-    <div class="subsurface" aria-hidden="true"></div>
-    <div class="vent" aria-hidden="true"></div>
-    <div class="microbe-lens" aria-hidden="true">
-      <span class="microbe microbe--one"></span>
-      <span class="microbe microbe--two"></span>
-      <span class="microbe microbe--three"></span>
-    </div>
-    <p class="hero__label hero__label--top">H2 escape is not a decorative arrow.</p>
-    <p class="hero__label hero__label--bottom">Concept illustration</p>
+  <div class="hero__visual">
+    <img src="{{ '/assets/img/posters/planet-water.svg' | relative_url }}" alt="Conceptual screen-print illustration of a blue water world, rocky shoreline and yellow sun.">
   </div>
+  <aside class="hero__ribbon">
+    <strong>Possibly a bad idea.</strong>
+    <span>Definitely worth testing.</span>
+  </aside>
 
   <div class="hero__stats" aria-label="Project framing">
     <div>
@@ -78,6 +60,7 @@ description: AQUA investigates how microbial hydrogen oxidation modulates hydrog
       edges.
     </p>
   </div>
+  <div class="intro-band__art"><img src="{{ '/assets/img/posters/escape.svg' | relative_url }}" alt="Conceptual illustration of hydrogen escaping above a rocky water world."></div>
   <div class="intro-band__note">
     <p>TODO: Add a precise one-sentence ERC project summary once final grant wording is approved.</p>
   </div>
@@ -85,7 +68,7 @@ description: AQUA investigates how microbial hydrogen oxidation modulates hydrog
 
 <section class="cards poster-panels" aria-label="AQUA research themes">
   <a class="card interactive-panel card--red" href="{{ '/science/' | relative_url }}">
-    <p class="card__label">01</p>
+    
     <h2>Hypothesis</h2>
     <p>
       Microbes might modulate escape fluxes before anyone gets sentimental about
@@ -93,7 +76,7 @@ description: AQUA investigates how microbial hydrogen oxidation modulates hydrog
     </p>
   </a>
   <a class="card interactive-panel card--blue" href="{{ '/expeditions/' | relative_url }}">
-    <p class="card__label">02</p>
+    
     <h2>Expeditions</h2>
     <p>
       Fieldwork goes where hydrogen, water, rock, and microbial metabolism refuse
@@ -101,7 +84,7 @@ description: AQUA investigates how microbial hydrogen oxidation modulates hydrog
     </p>
   </a>
   <a class="card interactive-panel card--yellow" href="{{ '/approach/' | relative_url }}">
-    <p class="card__label">03</p>
+    
     <h2>Approach</h2>
     <p>
       From microbial hydrogen oxidation to planetary water budgets, with the
@@ -109,7 +92,7 @@ description: AQUA investigates how microbial hydrogen oxidation modulates hydrog
     </p>
   </a>
   <a class="card interactive-panel card--red" href="{{ '/team/' | relative_url }}">
-    <p class="card__label">04</p>
+    
     <h2>Team</h2>
     <p>
       Scientists, fieldworkers, model builders, and collaborators working across
@@ -140,3 +123,4 @@ description: AQUA investigates how microbial hydrogen oxidation modulates hydrog
     <p><a href="{{ '/join/' | relative_url }}">Join the team!</a></p>
   </article>
 </section>
+

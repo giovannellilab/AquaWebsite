@@ -10,10 +10,11 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=package-b-3">
+    <link rel="stylesheet" href="{{ '/assets/css/creative.css' | relative_url }}?v=package-b2">
   </head>
   {% assign visual_mode = page.visual_mode | default: 'editorial' %}
   {% if page.collection == 'dispatches' %}{% assign visual_mode = 'exploration' %}{% endif %}
-  <body class="mode-{{ visual_mode }}">
+  <body class="mode-{{ visual_mode }}{% if page.url == '/' %} page-home{% endif %}">
     {% include header.html %}
     <main id="main-content">
       {{ content }}
@@ -23,3 +24,4 @@
     <script defer src="{{ '/assets/js/navigation.js' | relative_url }}"></script>
   </body>
 </html>
+
