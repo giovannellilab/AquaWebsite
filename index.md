@@ -7,12 +7,12 @@ description: AQUA investigates how microbial hydrogen oxidation modulates hydrog
 
 <section class="hero hero--poster">
   <div class="hero__content">
-    <p class="eyebrow">ERC-funded planetary microbiology</p>
+    <p class="eyebrow">ERC AQUA · Exploring the Hydrogen Frontiers</p>
     <h1><span class="hero__project">AQUA</span><span class="hero__headline">Planets have a<br><em>water <b>problem.</b></em></span></h1>
-    <p class="tagline">Microbes might be part of the solution. Or at least part of the accounting, which is usually where nature hides the knife.</p>
+    <p class="tagline">Could life be part of the solution?</p>
     <div class="hero__actions" aria-label="Featured site sections">
-      <a class="button button--primary" href="{{ '/science/' | relative_url }}">Read the science</a>
-      <a class="button button--ghost" href="{{ '/expeditions/' | relative_url }}">Follow the fieldwork</a>
+      <a class="button button--primary" href="{{ '/science/' | relative_url }}">Explore the hypothesis</a>
+      <a class="button button--ghost" href="{{ '/mission/' | relative_url }}">Discover our mission</a>
     </div>
   </div>
   <div class="hero__visual">
@@ -32,17 +32,17 @@ description: AQUA investigates how microbial hydrogen oxidation modulates hydrog
     <div>
       <span class="stat-icon stat-icon--flask" aria-hidden="true"></span>
       <strong>Microbes</strong>
-      <span>Interference welcome</span>
+      <span>Hydrogen cycling</span>
     </div>
     <div>
       <span class="stat-icon stat-icon--drop" aria-hidden="true"></span>
       <strong>Water</strong>
-      <span>Planetary accounting</span>
+      <span>Planetary water</span>
     </div>
     <div>
       <span class="stat-icon stat-icon--burst" aria-hidden="true"></span>
-      <strong>No shortcuts</strong>
-      <span>Annoying, but scientific</span>
+      <strong>Life</strong>
+      <span>Planetary habitability</span>
     </div>
   </div>
 </section>
@@ -50,19 +50,14 @@ description: AQUA investigates how microbial hydrogen oxidation modulates hydrog
 <section class="intro-band">
   <div class="intro-band__text">
     <p class="eyebrow">Mission</p>
-    <h2>Water loss is chemistry, physics, and biology arguing in the same room.</h2>
+    <h2>Earth has retained liquid water for billions of years.</h2>
     <p>
-      AQUA investigates how microbial hydrogen oxidation can alter the availability
-      of hydrogen for atmospheric escape. That matters because hydrogen escape is
-      one of the routes by which planets lose water over geological time. The
-      project links microbial metabolism, geochemical gradients, atmospheric
-      processes, and planetary habitability without sanding off the difficult
-      edges.
+      Other planets have lost much of theirs. Could microscopic life, hidden deep beneath our feet, have helped make the difference? AQUA explores the connection between microbes, hydrogen and the fate of planetary water.
     </p>
   </div>
   <div class="intro-band__art"><img src="{{ '/assets/img/posters/escape.svg' | relative_url }}" alt="Conceptual illustration of hydrogen escaping above a rocky water world."></div>
   <div class="intro-band__note">
-    <p>TODO: Add a precise one-sentence ERC project summary once final grant wording is approved.</p>
+    <p>From the depths of Earth's crust to the atmospheres of distant worlds, we investigate how life may shape the habitability of planets.</p>
   </div>
 </section>
 
@@ -71,32 +66,28 @@ description: AQUA investigates how microbial hydrogen oxidation modulates hydrog
     
     <h2>Hypothesis</h2>
     <p>
-      Microbes might modulate escape fluxes before anyone gets sentimental about
-      habitability. TODO: Replace with the confirmed AQUA hypothesis text.
+      Could microbial hydrogen consumption help planets retain their water?
     </p>
   </a>
   <a class="card interactive-panel card--blue" href="{{ '/expeditions/' | relative_url }}">
     
     <h2>Expeditions</h2>
     <p>
-      Fieldwork goes where hydrogen, water, rock, and microbial metabolism refuse
-      to stay in separate conceptual boxes. TODO: Add confirmed sites.
+      Explore the places where we investigate hydrogen, water, rock and microbial life.
     </p>
   </a>
   <a class="card interactive-panel card--yellow" href="{{ '/approach/' | relative_url }}">
     
     <h2>Approach</h2>
     <p>
-      From microbial hydrogen oxidation to planetary water budgets, with the
-      inconvenient middle scales left in. TODO: Add methods and models.
+      From laboratory experiments and field observations to the evolution of life and models of planetary water.
     </p>
   </a>
   <a class="card interactive-panel card--red" href="{{ '/team/' | relative_url }}">
     
     <h2>Team</h2>
     <p>
-      Scientists, fieldworkers, model builders, and collaborators working across
-      microbial metabolism, geochemistry, and planetary escape. TODO: Add people.
+      Meet the scientists and collaborators investigating the connections between life and planetary processes.
     </p>
   </a>
 </section>
@@ -117,8 +108,7 @@ description: AQUA investigates how microbial hydrogen oxidation modulates hydrog
     <p class="eyebrow">Join</p>
     <h2>The Hydrogen Frontier Needs You</h2>
     <p>
-      TODO: Add openings, collaboration calls, student opportunities, and contact
-      details for people who enjoy difficult gradients and honest uncertainty.
+      Explore opportunities to join the AQUA research community.
     </p>
     <p><a href="{{ '/join/' | relative_url }}">Join the team!</a></p>
   </article>
