@@ -2,7 +2,7 @@
 
 <div class="expedition-map">
   <div class="expedition-map__frame">
-    <img class="expedition-map__basemap" src="{{ '/assets/img/maps/world-equirectangular.svg' | relative_url }}" alt="" aria-hidden="true">
+    <img class="expedition-map__basemap" src="{{ '/assets/img/world-equirectangular.svg' | relative_url }}" alt="" aria-hidden="true" width="4378" height="2435">
 
     {% for site in sites %}
       {% assign x = site.longitude | plus: 180 | times: 100 | divided_by: 360 %}

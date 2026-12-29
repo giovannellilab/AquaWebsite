@@ -5,7 +5,7 @@ custom domain `www.projectaqua.eu`.
 
 ## Local Preview
 
-Install dependencies:
+Install dependencies (Ruby and Bundler are required; do not commit generated files or local gems):
 
 ```sh
 bundle install

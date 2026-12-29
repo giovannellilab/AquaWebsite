@@ -39,7 +39,9 @@
         {% endif %}
       </dl>
     {% endif %}
-    {% if member.email %}
+    {% if member.email and member.email != "" and member.email contains "TODO" %}
+      <p class="team-profile__meta">{{ member.email }}</p>
+    {% elsif member.email and member.email != "" %}
       <p class="team-profile__meta">
         <a href="mailto:{{ member.email }}">{{ member.email }}</a>
       </p>
@@ -47,7 +49,7 @@
     {% if member.links %}
       <p class="team-profile__links">
         {% for link in member.links %}
-          <a href="{{ link.url }}">{{ link.label }}</a>
+          {% if link.url and link.url != "#" and link.url != "" %}<a href="{{ link.url }}">{{ link.label }}</a>{% endif %}
         {% endfor %}
       </p>
     {% endif %}

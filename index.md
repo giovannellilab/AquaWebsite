@@ -16,7 +16,7 @@ description: AQUA investigates how microbial hydrogen oxidation modulates hydrog
     <p class="tagline">Microbes might be part of the solution. Or at least part of the accounting, which is usually where nature hides the knife.</p>
     <div class="hero__actions" aria-label="Featured site sections">
       <a class="button button--primary" href="{{ '/science/' | relative_url }}">Read the science</a>
-      <a class="button button--ghost" href="{{ '/fieldwork/' | relative_url }}">Follow the fieldwork</a>
+      <a class="button button--ghost" href="{{ '/expeditions/' | relative_url }}">Follow the fieldwork</a>
     </div>
     <aside class="hero__ribbon">
       <strong>Possibly a bad idea.</strong>

@@ -34,7 +34,6 @@ body {
   min-height: 100vh;
   margin: 0;
   background: #000;
-  overflow-x: hidden;
 }
 
 a {
@@ -204,11 +203,11 @@ h2 {
 
 h1 {
   max-width: 760px;
-  font-size: clamp(3.6rem, 9.4vw, 8.9rem);
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
 }
 
 h2 {
-  font-size: clamp(2.1rem, 4.4vw, 4.8rem);
+  font-size: clamp(1.5rem, 2.7vw, 2.25rem);
 }
 
 p {
@@ -230,10 +229,10 @@ p {
 .hero {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(300px, 0.82fr) minmax(420px, 1.18fr);
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   grid-template-rows: 1fr auto;
   gap: 20px 28px;
-  min-height: calc(100vh - 88px);
+  min-height: auto;
   padding: 34px 0 0;
   isolation: isolate;
 }
@@ -801,9 +800,7 @@ p {
   margin-top: 8px;
   font-size: clamp(1.6rem, 2vw, 2.4rem);
   letter-spacing: -0.02em;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  overflow-wrap: anywhere;
 }
 
 .card p:not(.card__label) {
@@ -1102,7 +1099,7 @@ p {
 
 .dispatch-page h1 {
   max-width: none;
-  font-size: clamp(3rem, 7vw, 6.8rem);
+  font-size: clamp(2.25rem, 4.8vw, 4rem);
 }
 
 .dispatch-page figure {
@@ -1136,7 +1133,7 @@ p {
 }
 
 .page-hero h1 {
-  font-size: clamp(3rem, 8vw, 7rem);
+  font-size: clamp(2.25rem, 4.8vw, 4rem);
 }
 
 .page-hero p:last-child {
@@ -1418,8 +1415,8 @@ dl.team-profile__meta {
 .expedition-map__frame {
   position: relative;
   width: 100%;
-  aspect-ratio: 2 / 1;
-  min-height: 360px;
+  aspect-ratio: 4378.13 / 2434.94;
+  min-height: 0;
   overflow: visible;
   background:
     radial-gradient(circle at 28% 32%, rgba(84, 197, 203, 0.24), transparent 30%),
@@ -1436,7 +1433,7 @@ dl.team-profile__meta {
   height: 100%;
   z-index: 1;
   display: block;
-  object-fit: fill;
+  object-fit: contain;
   opacity: 0.9;
   pointer-events: none;
 }
@@ -1674,11 +1671,11 @@ dl.team-profile__meta {
   }
 
   h1 {
-    font-size: clamp(3.1rem, 16vw, 5.8rem);
+    font-size: clamp(2rem, 8vw, 3rem);
   }
 
   h2 {
-    font-size: clamp(2rem, 10vw, 3.6rem);
+    font-size: clamp(1.4rem, 5vw, 1.75rem);
   }
 
   .hero {
@@ -1686,7 +1683,7 @@ dl.team-profile__meta {
   }
 
   .hero__visual {
-    min-height: 440px;
+    min-height: 350px;
   }
 
   .planet {
@@ -1757,7 +1754,7 @@ dl.team-profile__meta {
   }
 
   .expedition-map__frame {
-    min-height: 220px;
+    min-height: 0;
   }
 
   .expedition-map__marker-wrap,
@@ -1786,4 +1783,91 @@ dl.team-profile__meta {
   .content-grid article {
     padding: 20px;
   }
+}
+
+
+/* Package A: responsive containment and accessibility */
+[hidden] { display: none !important; }
+h1, h2, h3 { overflow-wrap: anywhere; line-height: 1.1; }
+.hero h1 { font-size: clamp(3rem, 6.3vw, 6rem); }
+.hero__content, .hero__visual, .intro-band > *, .split-section > *,
+.team-section > *, .team-list, .team-profile__body,
+.content-grid > *, .output-list > *, .dispatch-card, .hero__stats > * {
+  min-width: 0;
+}
+.hero__visual { min-height: 480px; }
+.hero__stats strong { overflow-wrap: anywhere; font-size: clamp(1rem, 1.7vw, 1.45rem); }
+.hero__stats { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.team-section { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.team-profile__photo { min-width: 0; }
+.team-profile__body h3 { font-size: clamp(1.5rem, 2.8vw, 2.5rem); }
+.team-profile:not(.team-profile--pi) .team-profile__body h3 { font-size: clamp(1.3rem, 2.3vw, 2rem); }
+.team-profile__meta, .team-profile__links, .contact-panel { overflow-wrap: anywhere; }
+.content-grid h2, .output-list h2, .timeline h2 { font-size: clamp(1.25rem, 2vw, 1.8rem); }
+.page-hero { padding: clamp(20px, 3.5vw, 42px) clamp(20px, 3vw, 32px); }
+.page-hero--team .eyebrow, .page-hero--news .eyebrow { color: var(--ink); }
+.card { min-height: 280px; }
+.card p:not(.card__label) { max-width: none; }
+.card h2 { font-size: clamp(1.25rem, 2vw, 2rem); }
+.split-section { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.expedition-map__frame { border: 0; outline: 2px solid rgba(242, 223, 191, 0.46); }
+.expedition-map__site-list { display: grid; }
+.expedition-map__marker-wrap:last-of-type .expedition-map__tooltip {
+  left: auto; right: 0; transform: translateY(8px);
+}
+.expedition-map__marker-wrap:last-of-type:hover .expedition-map__tooltip,
+.expedition-map__marker-wrap:last-of-type:focus-within .expedition-map__tooltip {
+  transform: none;
+}
+.site-nav a[aria-current="page"] { color: var(--yellow); }
+.site-nav a[aria-current="page"]::after { transform: scaleX(1); }
+.site-nav .site-nav__cta[aria-current="page"] { color: var(--ink); }
+.skip-link { position: absolute; left: 12px; top: 8px; transform: translateY(-200%); z-index: 100; background: var(--yellow); color: var(--ink); padding: 12px; }
+.skip-link:focus { transform: none; }
+.nav-toggle { background: var(--yellow); color: var(--ink); border: 0; padding: 12px 16px; min-height: 44px; font: 700 0.9rem "IBM Plex Mono", monospace; cursor: pointer; }
+#aqua-analytics-banner { position: fixed; bottom: 0; left: 0; right: 0; z-index: 10000; background: #fff; color: #05263b; border-top: 3px solid #efb307; padding: 12px 16px; box-shadow: 0 -2px 12px #0002; max-height: 55vh; overflow-y: auto; }
+#aqua-analytics-banner p { font: 14px/1.5 system-ui, sans-serif; max-width: 980px; margin: 0 auto 8px; }
+.analytics-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.analytics-actions button, .analytics-settings button { font: 600 14px/1.4 system-ui, sans-serif; cursor: pointer; min-height: 44px; padding: 8px 12px; background: white; border: 1px solid #05263b; color: #05263b; border-radius: 3px; }
+.analytics-actions button { min-width: 135px; }
+.analytics-settings { text-align: center; padding: 8px 12px 24px; }
+@media (max-width: 1280px) {
+  .site-header { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: center; }
+  .site-mark { justify-self: start; }
+  .site-nav { grid-column: 1 / -1; margin: 0; justify-content: flex-start; }
+  .site-nav.is-collapsible:not(.is-open) { display: none; }
+  .site-nav.is-open { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 4px 12px; }
+  .site-nav a { min-height: 44px; display: flex; align-items: center; padding: 10px 0; }
+  .site-nav .site-nav__cta { transform: none; padding: 10px; }
+}
+@media (max-width: 1020px) {
+  .hero__stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .hero__stats div:nth-child(odd) { border-right: 1px solid rgba(5,6,6,.34); }
+  .cards, .content-grid, .output-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .split-section { grid-template-columns: 1fr; }
+  .hero h1 { font-size: clamp(3rem, 9vw, 5.5rem); }
+  .hero__visual { min-height: 440px; }
+  .team-profile, .team-profile--pi { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 720px) {
+  .hero h1 { font-size: clamp(2.25rem, 10vw, 3.5rem); }
+  .hero__visual { min-height: 340px; }
+  .hero__content { padding: 12px 0; }
+  .hero__ribbon { transform: none; }
+  .hero__actions { gap: 10px; }
+  .button { max-width: 100%; transform: none; padding: 10px 12px; }
+  .card, .card--red, .card--blue, .card--yellow { min-height: 0; }
+  .cards, .content-grid, .output-list { grid-template-columns: 1fr; }
+  .hero__stats { grid-template-columns: 1fr; }
+  .hero__stats div:nth-child(odd) { border-right: 0; }
+  .hero__stats div:last-child { border-bottom: 0; }
+  .intro-band__note { transform: none; }
+  .split-panel { padding: 20px; }
+  .page-hero h1, .dispatch-page h1 { font-size: clamp(2rem, 7.5vw, 3rem); }
+  .expedition-map__marker-wrap, .expedition-map__marker { width: 20px; height: 20px; }
+  .expedition-map__marker { box-shadow: 0 0 0 4px rgba(84,197,203,.16); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0s !important; }
 }

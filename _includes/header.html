@@ -1,16 +1,19 @@
+<a class="skip-link" href="#main-content">Skip to content</a>
 <header class="site-header">
-  <a class="site-mark" href="{{ '/' | relative_url }}" aria-label="AQUA home">
+  <a class="site-mark" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %} aria-label="AQUA home">
     <span class="site-mark__stamp">ERC</span>
     <span class="site-mark__name">AQUA</span>
   </a>
-  <nav class="site-nav" aria-label="Primary navigation">
-    <a href="{{ '/science/' | relative_url }}">Hypothesis</a>
-    <a href="{{ '/mission/' | relative_url }}">Mission</a>
-    <a href="{{ '/expeditions/' | relative_url }}">Expeditions</a>
-    <a href="{{ '/approach/' | relative_url }}">Approach</a>
-    <a href="{{ '/team/' | relative_url }}">Team</a>
-    <a href="{{ '/dispatches/' | relative_url }}">Dispatches</a>
-    <a href="{{ '/contact/' | relative_url }}">Contact</a>
-    <a class="site-nav__cta" href="{{ '/join/' | relative_url }}">Join the team!</a>
+  <button class="nav-toggle" type="button" aria-controls="primary-nav" aria-expanded="false" hidden>Menu</button>
+  <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
+    <a href="{{ '/science/' | relative_url }}"{% if page.url == '/science/' %} aria-current="page"{% endif %}>Hypothesis</a>
+    <a href="{{ '/mission/' | relative_url }}"{% if page.url == '/mission/' %} aria-current="page"{% endif %}>Mission</a>
+    <a href="{{ '/expeditions/' | relative_url }}"{% if page.url == '/expeditions/' %} aria-current="page"{% endif %}>Expeditions</a>
+    <a href="{{ '/approach/' | relative_url }}"{% if page.url == '/approach/' %} aria-current="page"{% endif %}>Approach</a>
+    <a href="{{ '/team/' | relative_url }}"{% if page.url == '/team/' %} aria-current="page"{% endif %}>Team</a>
+    <a href="{{ '/dispatches/' | relative_url }}"{% if page.url == '/dispatches/' or page.collection == 'dispatches' %} aria-current="page"{% endif %}>Dispatches</a>
+    <a href="{{ '/outputs/' | relative_url }}"{% if page.url == '/outputs/' %} aria-current="page"{% endif %}>Outputs</a>
+    <a href="{{ '/contact/' | relative_url }}"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>Contact</a>
+    <a class="site-nav__cta" href="{{ '/join/' | relative_url }}"{% if page.url == '/join/' %} aria-current="page"{% endif %}>Join the team!</a>
   </nav>
 </header>
