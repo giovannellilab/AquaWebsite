@@ -388,7 +388,7 @@ p:last-child { margin-bottom: 0; }
 .card p:not(.card__label) { font-size: .96rem; }
 .interactive-panel { transition: transform 160ms ease, box-shadow 160ms ease; }
 .interactive-panel:hover { transform: translateY(-3px); box-shadow: 0 8px 22px #05263b24; }
-.split-section { display: grid; grid-template-columns: minmax(0,2fr) minmax(0,1fr); gap: var(--space); margin-top: var(--section); }
+.split-section { display: grid; grid-template-columns: minmax(0,2fr) minmax(0,1fr); align-items: start; gap: var(--space); margin-top: var(--section); }
 .split-panel { min-width: 0; }
 .split-panel h2 { margin-bottom: 16px; }
 .split-panel--join { padding: var(--space); background: var(--aqua); color: var(--navy); }
@@ -604,7 +604,7 @@ dl.team-profile__meta { margin: 12px 0; }
 .expedition-map__tooltip { background: var(--navy); color: var(--cream); border-color: var(--aqua); box-shadow: 0 4px 14px #05263b30; }
 .expedition-map__marker-wrap:last-of-type .expedition-map__tooltip { left: auto; right: 0; transform: translateY(8px); }
 .expedition-map__marker-wrap:last-of-type:hover .expedition-map__tooltip,.expedition-map__marker-wrap:last-of-type:focus-within .expedition-map__tooltip { transform: none; }
-.expedition-map__site-list { display: grid; }
+.expedition-map__site-list { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); }
 .expedition-map__site { padding: 16px; color: var(--navy); background: var(--white); border: 1px solid var(--line); }
 .expedition-map__site h3 { color: var(--navy); font: 800 1.1rem var(--sans); text-transform: none; }
 .expedition-map__site p { font-size: .9rem; }
@@ -618,7 +618,7 @@ dl.team-profile__meta { margin: 12px 0; }
   .cards { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .hero__stats { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .hero__stats div { border-bottom: 1px solid #05263b30; }
-  .content-grid,.output-list { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .content-grid,.output-list,.expedition-map__site-list { grid-template-columns: repeat(2,minmax(0,1fr)); }
 }
 @media (max-width: 850px) {
   .hero { grid-template-columns: minmax(0,1fr); }
@@ -652,7 +652,7 @@ dl.team-profile__meta { margin: 12px 0; }
   .hero__stats div { padding: 12px; grid-template-columns: 34px minmax(0,1fr); gap: 3px 8px; }
   .stat-icon { width: 34px; transform: scale(.85); transform-origin: left center; }
   .hero__stats strong { font-size: .95rem; }
-  .content-grid,.output-list,.cards { grid-template-columns: 1fr; }
+  .content-grid,.output-list,.cards,.expedition-map__site-list { grid-template-columns: 1fr; }
   .team-profile,.team-profile--pi { grid-template-columns: minmax(72px,100px) minmax(0,1fr); }
   .team-profile__body { padding: 14px; }
   .team-profile__body h3 { font-size: 1.2rem; }
