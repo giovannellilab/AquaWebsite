@@ -1,5 +1,6 @@
 ---
 layout: default
+visual_mode: exploration
 title: Expeditions
 permalink: /expeditions/
 description: Fieldwork updates and sites for AQUA.
@@ -13,6 +14,7 @@ description: Fieldwork updates and sites for AQUA.
     geochemistry, and hydrogen flux can be measured together. Nature rarely
     provides clean diagrams. We bring instruments anyway.
   </p>
+  {% include page-feature.html %}
 </section>
 
 <section class="field-sites" aria-labelledby="field-sites-title">

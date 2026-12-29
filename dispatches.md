@@ -1,5 +1,6 @@
 ---
 layout: default
+visual_mode: exploration
 title: Dispatches
 permalink: /dispatches/
 description: Dispatches from the AQUA hydrogen frontier.
@@ -12,6 +13,7 @@ description: Dispatches from the AQUA hydrogen frontier.
     Field notes, project updates, publication alerts, and short reports from
     the part of planetary water science where hydrogen refuses to sit still.
   </p>
+  {% include page-feature.html %}
 </section>
 
 {% assign dispatch_items = site.dispatches | default: empty | sort: "date" | reverse %}

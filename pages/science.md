@@ -1,11 +1,13 @@
 ---
 layout: default
+visual_mode: vision
 title: Science
 permalink: /science/
 description: The scientific basis for AQUA's work on microbial hydrogen oxidation, hydrogen escape, and planetary water loss.
 ---
 
-<section class="page-hero page-hero--science">
+<section class="page-hero page-hero--vision">
+  <div class="vision-copy">
   <p class="eyebrow">Science</p>
   <h1>Hydrogen escape is a planetary habit. Biology may interrupt it.</h1>
   <p>
@@ -13,6 +15,12 @@ description: The scientific basis for AQUA's work on microbial hydrogen oxidatio
     and the long-term fate of planetary water. Small metabolisms, large budgets.
     Deep time remains rude.
   </p>
+  </div>
+  {% if page.hero_image and page.hero_image != '' %}
+    {% include page-feature.html %}
+  {% else %}
+    <div class="vision-motif" aria-hidden="true"><div class="planet"></div><div class="moon moon--yellow"></div><div class="ocean"></div></div>
+  {% endif %}
 </section>
 
 <section class="content-grid">

@@ -1,5 +1,6 @@
 ---
 layout: default
+visual_mode: exploration
 title: News
 permalink: /news/
 description: News and updates from AQUA.
@@ -12,6 +13,7 @@ description: News and updates from AQUA.
     Project announcements, field dispatches, publications, and the occasional
     note that a stubborn measurement finally behaved.
   </p>
+  {% include page-feature.html %}
 </section>
 
 <section class="news-list">

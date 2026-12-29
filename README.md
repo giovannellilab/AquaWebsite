@@ -35,3 +35,9 @@ institutional details, team biographies, field sites, outputs, and contact
 details are confirmed.
 
 No license has been added yet.
+
+## Visual system (Package B)
+
+The palette is sourced from [AquaBrand](https://github.com/giovannellilab/AquaBrand/blob/main/guidelines/visual-identity.md). The shared CSS defines the brand tokens, spacing, typography, and three page modes. Pages default to editorial; use `visual_mode: vision` for the scientific narrative and `visual_mode: exploration` for field and dispatch pages. Dispatch detail pages use exploration automatically.
+
+For approved imagery, set `hero_image`, `hero_image_alt`, and optionally `hero_image_caption` in the relevant page's front matter. Use only original or appropriately authorized project imagery. Dispatches use `image`, `image_alt`, and optionally `image_caption`. Unset image fields intentionally render no image. To install the approved logo PNG, add the file and set `aqua_logo` in `_config.yml`. The current typographic mark is only a provisional fallback.

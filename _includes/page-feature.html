@@ -1,0 +1,6 @@
+{% if page.hero_image and page.hero_image != "" %}
+  <figure class="page-feature">
+    <img src="{{ page.hero_image | relative_url }}" alt="{{ page.hero_image_alt | default: '' | escape }}">
+    {% if page.hero_image_caption %}<figcaption>{{ page.hero_image_caption | escape }}</figcaption>{% endif %}
+  </figure>
+{% endif %}

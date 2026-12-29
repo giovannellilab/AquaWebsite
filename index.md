@@ -1,5 +1,6 @@
 ---
 layout: default
+visual_mode: vision
 title: Home
 description: AQUA investigates how microbial hydrogen oxidation modulates hydrogen escape and the long-term fate of planetary water.
 ---
@@ -37,7 +38,7 @@ description: AQUA investigates how microbial hydrogen oxidation modulates hydrog
       <span class="microbe microbe--three"></span>
     </div>
     <p class="hero__label hero__label--top">H2 escape is not a decorative arrow.</p>
-    <p class="hero__label hero__label--bottom">TODO: Replace this CSS placeholder with final AQUA illustration.</p>
+    <p class="hero__label hero__label--bottom">Concept illustration</p>
   </div>
 
   <div class="hero__stats" aria-label="Project framing">

@@ -1,4 +1,5 @@
 ---
+layout: dispatch
 title: No Shortcuts, Sadly
 date: 2026-04-18
 category: Short update

@@ -14,12 +14,14 @@ layout: default
 
   {% if page.image and page.image != "" %}
     <figure>
-      <img src="{{ page.image | relative_url }}" alt="">
+      <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: '' | escape }}">
+      {% if page.image_caption %}<figcaption>{{ page.image_caption | escape }}</figcaption>{% endif %}
     </figure>
   {% endif %}
 
   <div class="dispatch-page__body">
-    {{ content }}
+    {% assign article_text = content | strip_html | strip %}
+    {% if article_text == '' %}<p>{{ page.summary }}</p>{% else %}{{ content }}{% endif %}
   </div>
 
   {% if page.tags %}
