@@ -60,6 +60,40 @@ jobs:
             if(defects.length) process.exitCode=1;
           })().catch(err=>{console.error(err);process.exit(1)});
           JS
+      - name: Review overview
+        if: always()
+        run: |
+          python3 -m pip install Pillow
+          python3 <<'PY'
+          from PIL import Image, ImageOps, ImageDraw
+          import base64, io, pathlib
+          for width in (1440,390):
+            files=sorted(pathlib.Path('screenshots').glob(f'*-{width}.png'))
+            if not files: continue
+            thumb=(260,220) if width==1440 else (145,300)
+            cols=4 if width==1440 else 6
+            sheet=Image.new('RGB',(cols*thumb[0],((len(files)+cols-1)//cols)*(thumb[1]+24)), '#e3e1d9')
+            draw=ImageDraw.Draw(sheet)
+            for i,f in enumerate(files):
+              im=Image.open(f).convert('RGB')
+              h=min(im.height,int(im.width*thumb[1]/thumb[0]))
+              im=im.crop((0,0,im.width,h))
+              im.thumbnail(thumb)
+              x=(i%cols)*thumb[0]; y=(i//cols)*(thumb[1]+24)
+              sheet.paste(im,(x,y)); draw.text((x+3,y+thumb[1]),f.stem[:36],fill='#05263b')
+            sheet.save(f'screenshots/overview-{width}.jpg',quality=78)
+            buf=io.BytesIO(); sheet.save(buf,format='JPEG',quality=48)
+            data=base64.b64encode(buf.getvalue()).decode()
+            for k in range(0,len(data),8000): print(f'REVIEW_{width}_{k//8000}:'+data[k:k+8000])
+          for width in (1440,390):
+            f=pathlib.Path(f'screenshots/index-{width}.png')
+            if not f.exists(): continue
+            im=Image.open(f).convert('RGB'); im=im.crop((0,0,im.width,min(im.height,1000 if width==1440 else 1450)))
+            im.thumbnail((1000,1450))
+            buf=io.BytesIO(); im.save(buf,format='JPEG',quality=66)
+            data=base64.b64encode(buf.getvalue()).decode()
+            for k in range(0,len(data),8000): print(f'HOME_{width}_{k//8000}:'+data[k:k+8000])
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:

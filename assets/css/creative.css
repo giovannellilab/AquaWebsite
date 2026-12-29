@@ -169,3 +169,11 @@ h2 { font-size: clamp(2.4rem, 4.2vw, 4.5rem); }
 @media (min-width: 901px) {
   .mode-vision .content-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); }
 }
+
+/* Keep map popovers inside the viewport near the edges; marker coordinates are unchanged. */
+.expedition-map__marker-wrap--right .expedition-map__tooltip { left: auto; right: 0; transform: translateY(8px); }
+.expedition-map__marker-wrap--left .expedition-map__tooltip { left: 0; right: auto; transform: translateY(8px); }
+.expedition-map__marker-wrap--right:hover .expedition-map__tooltip,
+.expedition-map__marker-wrap--right:focus-within .expedition-map__tooltip,
+.expedition-map__marker-wrap--left:hover .expedition-map__tooltip,
+.expedition-map__marker-wrap--left:focus-within .expedition-map__tooltip { transform: none; }

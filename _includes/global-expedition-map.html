@@ -7,7 +7,7 @@
     {% for site in sites %}
       {% assign x = site.longitude | plus: 180 | times: 100 | divided_by: 360 %}
       {% assign y = 90 | minus: site.latitude | times: 100 | divided_by: 180 %}
-      <div class="expedition-map__marker-wrap" style="--x: {{ x }}%; --y: {{ y }}%;">
+      <div class="expedition-map__marker-wrap{% if x > 78 %} expedition-map__marker-wrap--right{% elsif x < 22 %} expedition-map__marker-wrap--left{% endif %}" style="--x: {{ x }}%; --y: {{ y }}%;">
         {% if site.url %}
           <a class="expedition-map__marker" href="{{ site.url | relative_url }}" aria-label="{{ site.name }}, {{ site.region }}, {{ site.country }}"></a>
         {% else %}
@@ -34,3 +34,4 @@
     {% endfor %}
   </div>
 </div>
+
