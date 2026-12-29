@@ -92,6 +92,14 @@ description: AQUA investigates how microbial hydrogen oxidation modulates hydrog
   </a>
 </section>
 
+<section class="callout" aria-labelledby="pulse-home-title">
+  <p class="eyebrow">AQUA PuLSE</p>
+  <h2 id="pulse-home-title">We hunt for earthquakes.</h2>
+  <p>Earthquakes can release hydrogen and alter the movement of fluids and gases deep underground. But how does the microbial life beneath our feet respond?</p>
+  <p>PuLSE is AQUA's earthquake fast-response research team. Working across Italy, we investigate these natural disturbances to understand how geological events influence the hidden biosphere.</p>
+  <p><a href="https://pulse.projectaqua.eu/">Explore AQUA PuLSE</a></p>
+</section>
+
 <section class="split-section" aria-label="AQUA dispatches and opportunities">
   <article class="split-panel split-panel--dispatches">
     <p class="eyebrow">Dispatches</p>

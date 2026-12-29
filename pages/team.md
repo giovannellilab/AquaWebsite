@@ -7,11 +7,9 @@ description: AQUA team members and collaborators.
 
 <section class="page-hero page-hero--team">
   <p class="eyebrow">Team</p>
-  <h1>People who enjoy difficult gradients.</h1>
+  <h1>Exploring together.</h1>
   <p>
-    AQUA brings together planetary science, microbiology, geochemistry, and
-    modelling. TODO: Replace placeholders with confirmed team biographies and
-    institutional affiliations.
+    AQUA brings together microbiology, geochemistry, evolutionary biology, planetary science and computational modelling to investigate life as a planetary force. Our research spans field expeditions, experimental microbiology and the reconstruction of processes that operate over geological time.
   </p>
 </section>
 
@@ -60,3 +58,21 @@ description: AQUA team members and collaborators.
     </div>
   </section>
 {% endif %}
+
+
+<section class="content-grid">
+  {% if research_members.size == 0 %}
+  <article>
+    <h2>Research team</h2>
+    <p>The programme is organised around four interconnected work packages: microbial rates and analytical methods, geological hydrogen cycling, the evolution and biochemical basis of hydrogen metabolism, and planetary-scale modelling. Team profiles will be added as appointments are confirmed.</p>
+    <p><a href="{{ '/join/' | relative_url }}">Research opportunities</a></p>
+  </article>
+  {% endif %}
+  {% if collaborator_members.size == 0 %}
+  <article>
+    <h2>Collaborations</h2>
+    <p>AQUA builds on the experience and international scientific network of the Giovannelli Lab. The programme welcomes collaborations in field geoscience, experimental microbiology, analytical instrumentation, evolutionary biology and Earth system modelling.</p>
+    <p><a href="https://www.donatogiovannelli.com/team/">Explore the Giovannelli Lab</a></p>
+  </article>
+  {% endif %}
+</section>

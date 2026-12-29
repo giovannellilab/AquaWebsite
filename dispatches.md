@@ -10,8 +10,7 @@ description: Dispatches from the AQUA hydrogen frontier.
   <p class="eyebrow">Dispatches</p>
   <h1>Dispatches from the Hydrogen Frontier</h1>
   <p>
-    Field notes, project updates, publication alerts, and short reports from
-    the part of planetary water science where hydrogen refuses to sit still.
+    Stories from the field, essays on the science behind AQUA, and updates on our research. Some dispatches are written for anyone curious about life and planets; others explore scientific questions and methods in greater depth. This is where we share the reasoning, observations and uncertainties behind the project.
   </p>
   {% include page-feature.html %}
 </section>

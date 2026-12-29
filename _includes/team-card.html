@@ -9,7 +9,7 @@
     {% if member.photo %}
       <img class="team-profile__image" src="{{ member.photo | relative_url }}" alt="{{ member.name }}">
     {% else %}
-      <div class="team-profile__image team-profile__placeholder" role="img" aria-label="Placeholder portrait for {{ member.name }}">
+      <div class="team-profile__image team-profile__placeholder" aria-hidden="true">
         <span>{{ member.name | slice: 0 }}</span>
       </div>
     {% endif %}
@@ -39,9 +39,7 @@
         {% endif %}
       </dl>
     {% endif %}
-    {% if member.email and member.email != "" and member.email contains "TODO" %}
-      <p class="team-profile__meta">{{ member.email }}</p>
-    {% elsif member.email and member.email != "" %}
+    {% if member.email and member.email != "" %}
       <p class="team-profile__meta">
         <a href="mailto:{{ member.email }}">{{ member.email }}</a>
       </p>

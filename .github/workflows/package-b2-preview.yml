@@ -1,7 +1,7 @@
-name: Package B2 preview
+name: AQUA responsive validation
 on:
   push:
-    branches: [package-b2]
+    branches: [package-b2, main]
   workflow_dispatch:
 permissions:
   contents: read

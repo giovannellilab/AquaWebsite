@@ -1,13 +1,12 @@
-- name: Principal Investigator Placeholder
+- name: Donato Giovannelli
   position: Principal Investigator
-  role: Project lead for AQUA
-  background: "TODO: Add PI background in planetary science, microbiology, geochemistry, modelling, or related fields."
-  education1: "TODO: Degree, institution, year"
-  education2: "TODO: Degree, institution, year"
-  email: "TODO: email@example.edu"
-  photo:
+  role: Full Professor of Microbiology, University of Naples Federico II
+  background: "Donato investigates how microbial life influences planetary processes and how the geosphere and biosphere have coevolved. His research combines work in extreme environments, laboratory microbiology, geochemistry and computational approaches, from hydrothermal vents and volcanic springs to the deep subsurface and polar regions. He leads the ERC AQUA project."
+  education1: "PhD, Applied Biology, Microbiology and Ecology, University of Naples Federico II (2013)"
+  education2: "MSc, Marine Ecology, Polytechnic University of Marche (2007)"
+  email: donato.giovannelli@unina.it
   links:
-    - label: Profile
-      url: "#"
-    - label: ORCID
-      url: "#"
+    - label: University profile
+      url: "https://www.dipartimentodibiologia.unina.it/personale/donato-giovannelli/"
+    - label: Giovannelli Lab
+      url: "https://www.donatogiovannelli.com/"

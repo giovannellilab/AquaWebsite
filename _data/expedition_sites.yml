@@ -1,53 +1,55 @@
 - name: Italy
-  region: Mediterranean field systems
+  region: Mediterranean
   country: Italy
   latitude: 42.5
   longitude: 12.5
-  summary: "TODO placeholder: candidate AQUA expedition region; coordinates are approximate."
-  status: Placeholder
-  url:
+  summary: "Volcanic and geothermal springs, ultramafic rocks, sedimentary basins and fault systems. Italy is also the focus of AQUA PuLSE."
+  status: Candidate region
 
-- name: Canadian Arctic
-  region: High-latitude analog environments
+- name: Canada
+  region: Continental and sedimentary settings
   country: Canada
-  latitude: 74.0
-  longitude: -95.0
-  summary: "TODO placeholder: candidate AQUA expedition region; coordinates are approximate."
-  status: Placeholder
-  url:
+  latitude: 58.0
+  longitude: -100.0
+  summary: "Potential sites for studying hydrogen from radiolysis in ancient rocks and hydrogen cycling in sedimentary environments."
+  status: Candidate region
 
 - name: Brazil
-  region: Tropical field systems
+  region: Continental crust and basins
   country: Brazil
   latitude: -10.0
   longitude: -55.0
-  summary: "TODO placeholder: candidate AQUA expedition region; coordinates are approximate."
-  status: Placeholder
-  url:
+  summary: "Potential regions for investigating radiolytic, thermogenic and biological hydrogen sources in diverse geological environments."
+  status: Candidate region
 
-- name: Namibia
-  region: Arid analog environments
-  country: Namibia
+- name: Southern Africa
+  region: Ancient continental crust
+  country: Southern Africa
   latitude: -22.0
-  longitude: 17.0
-  summary: "TODO placeholder: candidate AQUA expedition region; coordinates are approximate."
-  status: Placeholder
-  url:
+  longitude: 25.0
+  summary: "Ancient cratonic rocks and deep subsurface environments offer opportunities to investigate radiolytic hydrogen production."
+  status: Candidate region
 
-- name: Continental Australia
-  region: Continental interior analog environments
+- name: Australia
+  region: Continental interior
   country: Australia
   latitude: -25.0
   longitude: 134.0
-  summary: "TODO placeholder: candidate AQUA expedition region; coordinates are approximate."
-  status: Placeholder
-  url:
+  summary: "Stable continental crust and ancient rocks are potential settings for studying naturally produced hydrogen."
+  status: Candidate region
 
-- name: Kamchatka
-  region: Volcanic and geothermal systems
-  country: Russia
-  latitude: 56.0
-  longitude: 160.0
-  summary: "TODO placeholder: candidate AQUA expedition region; coordinates are approximate."
-  status: Placeholder
-  url:
+- name: Iceland
+  region: North Atlantic
+  country: Iceland
+  latitude: 65.0
+  longitude: -19.0
+  summary: "Volcanic and geothermal environments provide access to fluids shaped by magmatic and hydrothermal processes."
+  status: Candidate region
+
+- name: Greenland
+  region: Arctic continental crust
+  country: Greenland
+  latitude: 71.0
+  longitude: -42.0
+  summary: "Ancient continental rocks provide a potential setting for investigating hydrogen production and cycling in high-latitude environments."
+  status: Candidate region
