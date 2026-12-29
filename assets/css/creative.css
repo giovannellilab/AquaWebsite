@@ -179,3 +179,35 @@ h2 { font-size: clamp(2.4rem, 4.2vw, 4.5rem); }
 .expedition-map__marker-wrap--right:focus-within .expedition-map__tooltip,
 .expedition-map__marker-wrap--left:hover .expedition-map__tooltip,
 .expedition-map__marker-wrap--left:focus-within .expedition-map__tooltip { transform: none; }
+
+/* PuLSE retains its own visual identity within the AQUA homepage. */
+.page-home .pulse-home {
+  --pulse-ink: #101010;
+  --pulse-orange: #ff6500;
+  background: var(--pulse-ink);
+  color: #fff;
+  border-top: 8px solid var(--pulse-orange);
+}
+.page-home .pulse-home .eyebrow {
+  color: var(--pulse-orange);
+}
+.page-home .pulse-home h2 {
+  color: #fff;
+}
+.page-home .pulse-home__link {
+  display: inline-block;
+  max-width: 100%;
+  margin-top: 8px;
+  padding: 12px 20px;
+  background: var(--pulse-orange);
+  color: var(--pulse-ink);
+  font-weight: 800;
+  text-decoration: none;
+}
+.page-home .pulse-home__link:hover {
+  background: #fff;
+  color: var(--pulse-ink);
+}
+.page-home .pulse-home__link:focus-visible {
+  outline-color: #fff;
+}
