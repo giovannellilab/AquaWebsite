@@ -96,6 +96,7 @@ main {
 }
 
 .site-mark {
+  flex-shrink: 0;
   display: inline-flex;
   align-items: stretch;
   color: var(--cream);
@@ -129,6 +130,7 @@ main {
 }
 
 .site-nav {
+  min-width: 0;
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-end;
@@ -1831,7 +1833,7 @@ h1, h2, h3 { overflow-wrap: anywhere; line-height: 1.1; }
 .analytics-actions button, .analytics-settings button { font: 600 14px/1.4 system-ui, sans-serif; cursor: pointer; min-height: 44px; padding: 8px 12px; background: white; border: 1px solid #05263b; color: #05263b; border-radius: 3px; }
 .analytics-actions button { min-width: 135px; }
 .analytics-settings { text-align: center; padding: 8px 12px 24px; }
-@media (max-width: 1280px) {
+@media (max-width: 720px) {
   .site-header { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: center; }
   .site-mark { justify-self: start; }
   .site-nav { grid-column: 1 / -1; margin: 0; justify-content: flex-start; }

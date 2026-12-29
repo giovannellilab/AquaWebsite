@@ -3,7 +3,7 @@
   const button = document.querySelector('.nav-toggle');
   const nav = document.getElementById('primary-nav');
   if (!button || !nav) return;
-  const mobile = window.matchMedia('(max-width: 1280px)');
+  const mobile = window.matchMedia('(max-width: 720px)');
   function setOpen(open) {
     button.setAttribute('aria-expanded', String(open));
     button.textContent = open ? 'Close menu' : 'Menu';
