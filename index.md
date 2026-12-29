@@ -8,7 +8,7 @@ description: AQUA investigates how microbial hydrogen oxidation modulates hydrog
 <section class="hero hero--poster">
   <div class="hero__content">
     <p class="eyebrow">ERC-funded planetary microbiology</p>
-    <h1><span class="hero__project">AQUA</span><span class="hero__headline">Planets have a<br><em>water problem.</em></span></h1>
+    <h1><span class="hero__project">AQUA</span><span class="hero__headline">Planets have a<br><em>water <b>problem.</b></em></span></h1>
     <p class="tagline">Microbes might be part of the solution. Or at least part of the accounting, which is usually where nature hides the knife.</p>
     <div class="hero__actions" aria-label="Featured site sections">
       <a class="button button--primary" href="{{ '/science/' | relative_url }}">Read the science</a>
@@ -16,7 +16,7 @@ description: AQUA investigates how microbial hydrogen oxidation modulates hydrog
     </div>
   </div>
   <div class="hero__visual">
-    <img src="{{ '/assets/img/posters/planet-water.svg' | relative_url }}" alt="Conceptual screen-print illustration of a blue water world, rocky shoreline and yellow sun.">
+    <img src="{{ '/assets/img/posters/planet-water-home.svg' | relative_url }}" alt="Conceptual screen-print illustration of a blue water world, rocky shoreline and yellow sun.">
   </div>
   <aside class="hero__ribbon">
     <strong>Possibly a bad idea.</strong>
