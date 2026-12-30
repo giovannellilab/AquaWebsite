@@ -211,3 +211,21 @@ h2 { font-size: clamp(2.4rem, 4.2vw, 4.5rem); }
 .page-home .pulse-home__link:focus-visible {
   outline-color: #fff;
 }
+
+/* Homepage artwork — approved AQUA poster series. */
+.page-home .hero__visual { background: var(--navy); }
+.page-home .hero__visual img { display: block; width: 100%; max-width: none; height: auto; margin: 0; }
+@media (min-width: 721px) {
+  .page-home .hero__content { grid-column: 1; grid-row: 1; z-index: 2; }
+  .page-home .hero__visual { grid-column: 1/-1; grid-row: 1; min-height: 0; }
+  .page-home .hero__visual img { position: absolute; inset: 0 0 0 auto; width: 85%; height: 100%; object-fit: cover; object-position: 92% 50%; }
+  .page-home .hero__visual::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(90deg, var(--navy) 0%, var(--navy) 15%, #05263bf5 23%, #05263bd9 31%, #05263b8c 41%, #05263b25 53%, transparent 65%); }
+}
+@media (max-width: 720px) {
+  .page-home .hero__visual { max-height: none; }
+  .page-home .hero__visual img { object-fit: contain; }
+}
+.page-home .poster-panels .card { --card-inset: clamp(20px,3vw,48px); padding: 0 var(--card-inset) var(--card-inset); overflow: hidden; }
+.page-home .poster-panels .card__art { display: block; width: calc(100% + 2 * var(--card-inset)); max-width: none; margin: 0 calc(-1 * var(--card-inset)) clamp(15px,2vw,24px); aspect-ratio: 4/3; object-fit: cover; object-position: center; mask-image: linear-gradient(#000 0 87%, transparent 100%); }
+.page-home .poster-panels .card:nth-child(2) .card__art { object-position: right center; }
+.page-home .poster-panels .card:nth-child(3) .card__art { object-position: center 45%; }

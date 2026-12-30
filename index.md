@@ -16,7 +16,7 @@ description: AQUA investigates how microbial hydrogen oxidation modulates hydrog
     </div>
   </div>
   <div class="hero__visual">
-    <img src="{{ '/assets/img/posters/planet-water-home.svg' | relative_url }}" alt="Conceptual screen-print illustration of a blue water world, rocky shoreline and yellow sun.">
+    <img src="{{ '/assets/img/posters/hero-geothermal.webp' | relative_url }}" alt="Retro poster illustration of a field scientist exploring a terrestrial geothermal landscape beneath a symbolic Earth." width="1672" height="941" fetchpriority="high" decoding="async">
   </div>
   <aside class="hero__ribbon">
     <strong>Possibly a bad idea.</strong>
@@ -63,28 +63,28 @@ description: AQUA investigates how microbial hydrogen oxidation modulates hydrog
 
 <section class="cards poster-panels" aria-label="AQUA research themes">
   <a class="card interactive-panel card--red" href="{{ '/science/' | relative_url }}">
-    
+    <img class="card__art" src="{{ '/assets/img/posters/card-hypothesis.webp' | relative_url }}" alt="" width="931" height="960" loading="lazy" decoding="async">
     <h2>Hypothesis</h2>
     <p>
       Could microbial hydrogen consumption help planets retain their water?
     </p>
   </a>
   <a class="card interactive-panel card--blue" href="{{ '/expeditions/' | relative_url }}">
-    
+    <img class="card__art" src="{{ '/assets/img/posters/card-expeditions.webp' | relative_url }}" alt="" width="960" height="640" loading="lazy" decoding="async">
     <h2>Expeditions</h2>
     <p>
       Explore the places where we investigate hydrogen, water, rock and microbial life.
     </p>
   </a>
   <a class="card interactive-panel card--yellow" href="{{ '/approach/' | relative_url }}">
-    
+    <img class="card__art" src="{{ '/assets/img/posters/card-approach.webp' | relative_url }}" alt="" width="895" height="960" loading="lazy" decoding="async">
     <h2>Approach</h2>
     <p>
       From laboratory experiments and field observations to the evolution of life and models of planetary water.
     </p>
   </a>
   <a class="card interactive-panel card--red" href="{{ '/team/' | relative_url }}">
-    
+    <img class="card__art" src="{{ '/assets/img/posters/card-team.webp' | relative_url }}" alt="" width="960" height="640" loading="lazy" decoding="async">
     <h2>Team</h2>
     <p>
       Meet the scientists and collaborators investigating the connections between life and planetary processes.
