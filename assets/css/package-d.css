@@ -4,7 +4,7 @@
 .footer-host {margin:14px 0!important}
 .footer-links {display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:18px}
 .footer-links a {display:inline-flex;align-items:center;min-height:44px;font-size:.88rem}
-.footer-funding__logo {display:block;width:min(100%,154px);background:#fff;padding:12px;margin:0 0 14px}
+.footer-funding__logo {display:block;width:min(100%,89px);background:#fff;padding:12px;margin:0 0 14px}
 .footer-funding__logo img {width:100%;height:auto}
 .site-footer .footer-disclaimer {margin-top:12px;font-size:.8rem;line-height:1.55;color:var(--cream)}
 .policy-page {max-width:82ch;padding:var(--section) 0;color:var(--navy)}
