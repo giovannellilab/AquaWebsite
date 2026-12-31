@@ -1,0 +1,40 @@
+{% assign seo_title = page.title | default: site.title %}
+{% if page.url == "/" %}{% assign seo_title = "AQUA — Life, hydrogen and planetary water" %}{% endif %}
+{% assign seo_desc = page.description | default: page.summary | default: site.description | strip_html | normalize_whitespace %}
+{% assign seo_image = page.social_image | default: site.social_image | absolute_url %}
+{% assign canonical = page.url | absolute_url %}
+<title>{{ seo_title | escape }}{% unless page.url == "/" or seo_title == site.title %} | AQUA{% endunless %}</title>
+<meta name="description" content="{{ seo_desc | escape }}">
+<link rel="canonical" href="{{ canonical | escape }}">
+<meta property="og:site_name" content="AQUA">
+<meta property="og:locale" content="en_GB">
+<meta property="og:type" content="{% if page.collection == 'dispatches' %}article{% else %}website{% endif %}">
+<meta property="og:title" content="{{ seo_title | escape }}{% unless page.url == "/" %} | AQUA{% endunless %}">
+<meta property="og:description" content="{{ seo_desc | escape }}">
+<meta property="og:url" content="{{ canonical | escape }}">
+<meta property="og:image" content="{{ seo_image | escape }}">
+<meta property="og:image:alt" content="{{ page.image_alt | default: 'AQUA conceptual illustration of Earth and geothermal field science' | escape }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ seo_title | escape }} | AQUA">
+<meta name="twitter:description" content="{{ seo_desc | escape }}">
+<meta name="twitter:image" content="{{ seo_image | escape }}">
+<meta name="twitter:image:alt" content="{{ page.image_alt | default: 'AQUA conceptual illustration of Earth and geothermal field science' | escape }}">
+{% if site.search_console_verification and site.search_console_verification != '' %}<meta name="google-site-verification" content="{{ site.search_console_verification | escape }}">{% endif %}
+{% if page.collection == 'dispatches' %}
+<meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","@id":{{ canonical | append: '#article' | jsonify }},"headline":{{ seo_title | jsonify }},"description":{{ seo_desc | jsonify }},"url":{{ canonical | jsonify }},"mainEntityOfPage":{{ canonical | jsonify }},"image":{{ seo_image | jsonify }},"datePublished":{{ page.date | date_to_xmlschema | jsonify }},"author":{"@type":"{% if page.author == 'AQUA' or page.author == nil %}Organization{% else %}Person{% endif %}","name":{{ page.author | default: 'AQUA' | jsonify }}},"publisher":{"@type":"Organization","name":"AQUA","url":{{ site.url | jsonify }}},"isPartOf":{"@type":"WebSite","name":"AQUA","url":{{ site.url | jsonify }}}}
+</script>
+{% elsif page.url == '/' %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://www.projectaqua.eu/#website","name":"AQUA","url":"https://www.projectaqua.eu/","inLanguage":"en","about":{"@id":"https://www.projectaqua.eu/#project"}},{"@type":"ResearchProject","@id":"https://www.projectaqua.eu/#project","name":"AQUA","alternateName":"The evolution of biological hydrogen oxidation as a key mechanism to prevent planetary water loss","description":{{ site.description | jsonify }},"url":"https://www.projectaqua.eu/","identifier":{"@type":"PropertyValue","propertyID":"DOI","value":"10.3030/101229475"},"sameAs":"https://doi.org/10.3030/101229475","startDate":"2027-01-01","endDate":"2031-12-31","parentOrganization":{"@type":"CollegeOrUniversity","name":"University of Naples Federico II","url":"https://www.unina.it/"},"funder":{"@type":"Organization","name":"European Research Council","url":"https://erc.europa.eu/"},"funding":{"@type":"Grant","identifier":"101229475","url":"https://doi.org/10.3030/101229475","funder":{"@type":"Organization","name":"European Union"}},"member":{"@type":"Person","name":"Donato Giovannelli","jobTitle":"Principal Investigator","url":"https://www.dipartimentodibiologia.unina.it/personale/donato-giovannelli/"}}]}
+</script>
+{% elsif page.url == '/outputs/' %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CollectionPage","name":"AQUA research outputs and related resources","url":{{ canonical | jsonify }},"mainEntity":{"@type":"ItemList","itemListElement":[{% assign first_item = true %}{% for group in site.data.outputs %}{% for item in group.items %}{% unless first_item %},{% endunless %}{% assign first_item = false %}{"@type":"{% if item.type contains 'Software' %}SoftwareSourceCode{% elsif item.type contains 'Dataset' %}Dataset{% elsif item.type contains 'Publication' %}ScholarlyArticle{% else %}CreativeWork{% endif %}","name":{{ item.title | jsonify }},"description":{{ item.description | jsonify }},"url":{{ item.links.first.url | jsonify }},"sameAs":[{% for link in item.links %}{{ link.url | jsonify }}{% unless forloop.last %},{% endunless %}{% endfor %}]}{% endfor %}{% endfor %}]}}
+</script>
+{% else %}
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":{{ seo_title | jsonify }},"description":{{ seo_desc | jsonify }},"url":{{ canonical | jsonify }},"isPartOf":{"@type":"WebSite","name":"AQUA","url":"https://www.projectaqua.eu/"}}</script>
+{% endif %}

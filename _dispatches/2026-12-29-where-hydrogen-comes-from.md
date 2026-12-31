@@ -11,6 +11,7 @@ tags:
 full_feature: true
 author: AQUA
 image: /assets/img/posters/card-hypothesis.webp
+social_image: /assets/img/social/2026-12-29-where-hydrogen-comes-from.jpg
 image_alt: "Poster illustration of Earth and geothermal hydrogen"
 image_caption: "Conceptual AQUA illustration, not a quantitative scientific diagram."
 ---

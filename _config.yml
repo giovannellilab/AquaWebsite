@@ -28,6 +28,18 @@ exclude:
   - node_modules/
   - README.md
   - CONTRIBUTING.md
+  - RELEASE-AUDIT.md
+  - scripts/
+  - package.json
+  - package-lock.json
 
 # Set to the approved AQUA PNG path only after the actual asset is added.
 aqua_logo: ""
+
+project_doi: "10.3030/101229475"
+project_grant: "101229475"
+project_start: "2027-01-01"
+project_end: "2031-12-31"
+social_image: "/assets/img/social/aqua.jpg"
+# Add a Google Search Console verification token only after domain ownership is verified.
+search_console_verification: ""

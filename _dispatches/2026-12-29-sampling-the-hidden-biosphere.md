@@ -11,6 +11,7 @@ tags:
 full_feature: true
 author: AQUA
 image: /assets/img/posters/card-expeditions.webp
+social_image: /assets/img/social/2026-12-29-sampling-the-hidden-biosphere.jpg
 image_alt: "Poster illustration of a field scientist at a geothermal spring"
 image_caption: "Conceptual illustration of field research; not an AQUA fieldwork photograph."
 ---

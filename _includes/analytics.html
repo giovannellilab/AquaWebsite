@@ -1,9 +1,9 @@
 <aside id="aqua-analytics-banner" hidden aria-label="Analytics preferences">
-  <p>Optional Google Analytics helps us understand how visitors use the AQUA project website. Analytics is off unless you enable it. Google may receive usage and device information and use analytics cookies. No advertising features are enabled by this implementation. You can withdraw your choice at any time. <a href="https://policies.google.com/privacy">Google privacy policy</a>.</p>
+  <p>Optional Google Analytics helps us understand how visitors use the AQUA project website. Analytics is off unless you enable it. Google may receive usage and device information and use analytics cookies. No advertising features are enabled by this implementation. You can withdraw your choice at any time. <a href="{{ '/cookies/' | relative_url }}">Cookie policy</a> · <a href="{{ '/privacy/' | relative_url }}">Privacy notice</a>.</p>
   <div class="analytics-actions">
     <button type="button" id="aqua-analytics-reject">Disable analytics</button>
     <button type="button" id="aqua-analytics-accept">Enable analytics</button>
   </div>
 </aside>
 <div class="analytics-settings"><button type="button" id="aqua-analytics-settings" aria-controls="aqua-analytics-banner" aria-expanded="false">Analytics preferences</button></div>
-<script defer src="{{ '/assets/js/analytics.js' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/analytics.js' | relative_url }}?v=package-d"></script>

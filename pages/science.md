@@ -1,7 +1,7 @@
 ---
 layout: default
 visual_mode: vision
-title: Science
+title: Hypothesis
 permalink: /science/
 description: The scientific basis for AQUA's work on microbial hydrogen oxidation, hydrogen escape, and planetary water loss.
 ---

@@ -1,0 +1,44 @@
+/* Package D: institutional footer and targeted accessibility corrections. */
+.site-footer {align-items:start;gap:clamp(24px,5vw,64px)}
+.footer-project > p:first-child {font-size:1.04rem;max-width:45ch}
+.footer-host {margin:14px 0!important}
+.footer-links {display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:18px}
+.footer-links a {display:inline-flex;align-items:center;min-height:44px;font-size:.88rem}
+.footer-funding__logo {display:block;width:min(100%,340px);background:#fff;padding:12px;margin:0 0 14px}
+.footer-funding__logo img {width:100%;height:auto}
+.site-footer .footer-disclaimer {margin-top:12px;font-size:.8rem;line-height:1.55;color:var(--cream)}
+.policy-page {max-width:82ch;padding:var(--section) 0;color:var(--navy)}
+.policy-page h1 {margin-bottom:20px}
+.policy-page h2 {font-size:clamp(1.9rem,3vw,2.7rem);margin:30px 0 12px}
+.policy-page p,.policy-page li {overflow-wrap:anywhere}
+.policy-page a {text-decoration:underline}
+.policy-page .policy-note {border-left:4px solid var(--orange);background:var(--cream);padding:16px}
+.policy-page table {border-collapse:collapse;width:100%;margin-bottom:18px}
+.policy-page th,.policy-page td {border:1px solid var(--line);padding:10px;text-align:left;overflow-wrap:anywhere}
+.policy-page th {background:var(--cream)}
+.policy-page button {font:700 .88rem var(--sans);color:var(--navy);background:var(--yellow);border:2px solid var(--navy);padding:10px 15px;min-height:44px;cursor:pointer}
+a:focus-visible,button:focus-visible {outline:3px solid var(--navy);outline-offset:3px;box-shadow:0 0 0 2px var(--cream)}
+.site-header a:focus-visible,.site-footer a:focus-visible,.analytics-settings button:focus-visible,.mode-vision a:focus-visible {outline:3px solid var(--yellow);box-shadow:0 0 0 2px var(--navy)}
+.page-home .split-section a:focus-visible,.page-home .poster-panels a:focus-visible {outline-color:var(--navy);outline-offset:-3px;box-shadow:none}
+.magazine-feature a:focus-visible {outline-color:var(--yellow)}
+#main-content:focus {outline:none}
+@media (max-width:720px) {.site-footer{grid-template-columns:1fr}.footer-funding__logo{width:min(100%,300px)}}
+@media (prefers-reduced-motion:reduce) {*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* Use the darker accessible companion shade only for small text on cream. */
+.magazine-back,.magazine-article__header > .eyebrow,.news-list time,.timeline span,.mode-editorial .page-hero > .eyebrow,.figure-block--mission > div > .eyebrow {color:#1b6d84}
+@media (max-width:720px) {
+  .map-geographic .expedition-map__marker-wrap,.map-geographic .expedition-map__marker{width:24px;height:24px;margin:0}
+  /* Separate adjacent Greenland/Iceland hit areas; the visible dots stay at exact geographic coordinates. */
+  .map-geographic .map-marker--planned .expedition-map__marker{background:transparent;border:0;box-shadow:none}
+  .map-geographic .map-marker--planned .expedition-map__marker::before{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:17px;height:17px;border-radius:50%;background:var(--yellow);border:2px solid var(--navy);box-shadow:0 0 0 3px #fbb43c55;pointer-events:none}
+  .map-geographic .expedition-map__marker[href="#region-greenland"]{left:-5px}
+  .map-geographic .expedition-map__marker[href="#region-greenland"]::before{margin-left:5px}
+  .map-geographic .expedition-map__marker[href="#region-iceland"]{left:5px}
+  .map-geographic .expedition-map__marker[href="#region-iceland"]::before{margin-left:-5px}
+}
+
+@media (max-width:380px) {
+  .map-geographic .expedition-map__marker[href="#region-italy"]{top:8px}
+  .map-geographic .expedition-map__marker[href="#region-italy"]::before{margin-top:-8px}
+}

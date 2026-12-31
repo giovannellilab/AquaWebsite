@@ -1,6 +1,6 @@
 <a class="skip-link" href="#main-content">Skip to content</a>
 <header class="site-header">
-  <a class="site-mark" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %} aria-label="AQUA home">
+  <a class="site-mark" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %} aria-label="{% if site.aqua_logo and site.aqua_logo != '' %}AQUA home{% else %}ERC AQUA home{% endif %}">
     {% if site.aqua_logo and site.aqua_logo != "" %}
       <img class="site-mark__image" src="{{ site.aqua_logo | relative_url }}" alt="AQUA">
     {% else %}

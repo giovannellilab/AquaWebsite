@@ -3,23 +3,22 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
-    <meta name="description" content="{{ page.description | default: site.description | strip_html | normalize_whitespace }}">
-    <link rel="canonical" href="{{ page.url | absolute_url }}">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400;500;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    {% include metadata.html %}
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <link rel="stylesheet" href="{{ '/assets/css/local-fonts.css' | relative_url }}?v=1">
+    <link rel="preload" href="{{ '/assets/fonts/bebas-neue.ttf' | relative_url }}" as="font" type="font/ttf" crossorigin>
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=package-b-3">
     <link rel="stylesheet" href="{{ '/assets/css/creative.css' | relative_url }}?v=package-c-artwork">
     {% if page.editorial_catalogue or page.editorial_magazine or page.expedition_plan or page.collection == "dispatches" %}
     <link rel="stylesheet" href="{{ '/assets/css/editorial-c34.css' | relative_url }}?v=home-dispatches">
     {% endif %}
+    <link rel="stylesheet" href="{{ '/assets/css/package-d.css' | relative_url }}?v=1">
   </head>
   {% assign visual_mode = page.visual_mode | default: 'editorial' %}
   {% if page.collection == 'dispatches' %}{% assign visual_mode = 'exploration' %}{% endif %}
   <body class="mode-{{ visual_mode }}{% if page.url == '/' %} page-home{% endif %}">
     {% include header.html %}
-    <main id="main-content">
+    <main id="main-content" tabindex="-1">
       {{ content }}
     </main>
     {% include footer.html %}

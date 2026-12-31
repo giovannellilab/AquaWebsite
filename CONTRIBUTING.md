@@ -22,7 +22,7 @@ full_feature: true
 ---
 ```
 
-Allowed categories (defined in `_data/dispatch_categories.yml`): Field Notes, Deep Dives, Perspectives, Behind the Science, Project Updates. Use only one `featured: true` across published dispatches. If none, the newest story is featured. The homepage retains its compact list.
+Allowed categories (defined in `_data/dispatch_categories.yml`): Field Notes, Deep Dives, Perspectives, Behind the Science, Project Updates. Use only one `featured: true` across published dispatches. If none, the newest story is featured. The homepage and magazine use the same illustrated card component. The homepage automatically shows the three newest dispatches. A `social_image` JPEG (1200 × 630) can be supplied for social sharing; otherwise the project default is used.
 
 Write the article in Markdown, optionally using headings; embed images using the reusable Liquid include:
 
@@ -49,3 +49,11 @@ For an actual campaign add a Markdown record under `_expeditions/` with `title`,
 ## Review
 
 Build Jekyll with the locked dependencies. Test page navigation, images, category filters, map links, mobile overflow, analytics consent and existing URLs before deployment. Review changes in GitHub; never modify AquaPulse from this repository.
+
+## Institutional, accessibility and metadata checks
+
+Use the official combined ERC/EU Horizon Europe asset unchanged. Keep grant DOI and host institution current with CORDIS. Do not remove the funding disclaimer. Never add external trackers, fonts or embeds without privacy review. Keep the analytics consent opt-in and verify rejection/withdrawal. For images, include useful alt text, native dimensions and credits; decorative images have empty alt text. Scientific illustrations require equivalent explanatory text. Add unique page descriptions; article covers can have local 1200 × 630 JPEG social previews. Check sitemap, JSON-LD, links and the CI accessibility results. The accessibility target is WCAG 2.2 AA, not an automatic certification.
+
+## Release
+
+Read RELEASE-AUDIT.md for the institutional confirmations that remain outstanding. Run the existing Jekyll build and responsive validation workflow. Verify the public deployment on the custom domain, test desktop/mobile and check the new content. Tag only a tested commit, retaining a rollback reference. Do not commit access tokens or Search Console credentials.

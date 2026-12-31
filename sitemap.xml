@@ -1,0 +1,10 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% assign html_pages = site.pages | where: "layout", "default" %}
+{% for page in html_pages %}{% unless page.noindex %}<url><loc>{{ page.url | absolute_url | xml_escape }}</loc></url>{% endunless %}{% endfor %}
+{% for article in site.dispatches %}<url><loc>{{ article.url | absolute_url | xml_escape }}</loc></url>{% endfor %}
+</urlset>

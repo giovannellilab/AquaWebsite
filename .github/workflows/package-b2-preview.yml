@@ -20,7 +20,7 @@ jobs:
           node-version: '22'
       - name: Render and check responsive pages
         run: |
-          npm install --prefix "$RUNNER_TEMP/aqua-test" playwright
+          npm install --prefix "$RUNNER_TEMP/aqua-test" playwright axe-core
           "$RUNNER_TEMP/aqua-test/node_modules/.bin/playwright" install --with-deps chromium
           python3 -m http.server 8765 -d _site >/tmp/aqua-server.log 2>&1 &
           mkdir -p screenshots
@@ -60,6 +60,7 @@ jobs:
             if(defects.length) process.exitCode=1;
           })().catch(err=>{console.error(err);process.exit(1)});
           JS
+          node scripts/validate.mjs
       - name: Review overview
         if: always()
         run: |

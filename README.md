@@ -30,11 +30,7 @@ Open `http://localhost:4000`.
 
 ## Content Notes
 
-Several sections are deliberately marked `TODO` until grant wording,
-institutional details, team biographies, field sites, outputs, and contact
-details are confirmed.
-
-No license has been added yet.
+The project grant, host, and dates are verified against CORDIS. Team portraits and actual expedition photographs will be added when supplied. See [CONTRIBUTING.md](CONTRIBUTING.md) and [RELEASE-AUDIT.md](RELEASE-AUDIT.md) for editorial and institutional checks. No blanket license has been added.
 
 ## Visual system (Package B)
 
@@ -52,3 +48,7 @@ The `package-b2` branch is for review only. Its preview workflow builds the
 Jekyll site and captures desktop/mobile screenshots as an Actions artifact.
 The workflow does not deploy to GitHub Pages. Production stays on main.
 
+
+## Package D
+
+The site delivers local fonts, official funding acknowledgement, privacy/cookie/accessibility notices, structured metadata, social previews, sitemap and robots.txt. Production deploys from main; automated testing does not certify WCAG or GDPR compliance. Search Console verification requires an authorized domain-owner account. See RELEASE-AUDIT.md.

@@ -1,8 +1,17 @@
 <footer class="site-footer">
-  <p>
-    AQUA investigates how microbial hydrogen cycling may influence the long-term fate of planetary water.
-  </p>
-  <p class="fine-print">
-    Funded by the European Research Council (ERC) under the European Union’s Horizon Europe research and innovation programme (grant agreement No. 101229475). Hosted by the University of Naples Federico II.
-  </p>
+  <div class="footer-project">
+    <p>AQUA investigates how microbial hydrogen cycling may influence the long-term fate of planetary water.</p>
+    <p class="footer-host">Hosted by the <a href="https://www.unina.it/">University of Naples Federico II</a>, Department of Biology.</p>
+    <nav class="footer-links" aria-label="Site information">
+      <a href="{{ '/privacy/' | relative_url }}">Privacy</a>
+      <a href="{{ '/cookies/' | relative_url }}">Cookies</a>
+      <a href="{{ '/accessibility/' | relative_url }}">Accessibility</a>
+      <a href="{{ '/contact/' | relative_url }}">Contact</a>
+    </nav>
+  </div>
+  <div class="footer-funding">
+    <a class="footer-funding__logo" href="https://erc.europa.eu/"><img src="{{ '/assets/img/institutional/erc-eu.png' | relative_url }}" alt="European Research Council and European Union — Funded by the European Union" width="2907" height="1252" loading="lazy" decoding="async"></a>
+    <p class="fine-print">Funded by the European Union through the European Research Council (ERC), Horizon Europe, grant agreement No. <a href="https://doi.org/10.3030/101229475">101229475</a>.</p>
+    <p class="footer-disclaimer">Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the European Union or the European Research Council Executive Agency. Neither the European Union nor the granting authority can be held responsible for them.</p>
+  </div>
 </footer>

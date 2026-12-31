@@ -11,6 +11,7 @@ tags:
 full_feature: true
 author: AQUA
 image: /assets/img/posters/hero-geothermal.webp
+social_image: /assets/img/social/2026-12-29-hydrogen-frontier-opens.jpg
 image_alt: "Terrestrial field scientist beneath a symbolic Earth"
 image_caption: "Conceptual AQUA illustration — not a photograph of an AQUA expedition."
 featured: true

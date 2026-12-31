@@ -2,6 +2,7 @@
 layout: default
 title: Join the Team
 permalink: /join/
+description: Explore research opportunities and ways to collaborate with the AQUA project.
 ---
 
 <section class="page-hero page-hero--contact">
