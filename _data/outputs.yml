@@ -1,0 +1,90 @@
+- id: aqua-publications
+  title: AQUA publications and preprints
+  description: Peer-reviewed articles and preprints arising from the project.
+  items: []
+  empty: Publications will appear here as they become available.
+- id: software
+  title: Research software and methods
+  description: Established Giovannelli Lab resources relevant to AQUA; developed before the project.
+  items:
+    - title: MC-HYD
+      description: Curated hydrogenase database and functional annotation toolkit for genomes, MAGs and metagenomic sequencing reads.
+      type: Database · Software
+      icon: /assets/img/software/mc-hyd.svg
+      links:
+        - label: Repository
+          url: https://github.com/giovannellilab/MC_HYD
+    - title: Geomosaic
+      description: Modular metagenomic analysis framework integrating read-based analyses, assemblies and genome-resolved approaches.
+      type: Software · CoEvolve
+      icon: /assets/img/software/geomosaic.webp
+      links:
+        - label: Repository
+          url: https://github.com/giovannellilab/Geomosaic
+        - label: Software DOI
+          url: https://doi.org/10.5281/zenodo.11036349
+        - label: Preprint DOI
+          url: https://doi.org/10.64898/2026.09.05.749574
+    - title: Field sampling SOP
+      description: Standardized field protocols, templates and resources for sampling deeply sourced seeps.
+      type: Protocol · CoEvolve
+      icon: /assets/img/software/field-sop.svg
+      links:
+        - label: Repository
+          url: https://github.com/giovannellilab/Field_sampling_SOP
+- id: related-data
+  title: Related hydrogen datasets and research
+  description: Resources from associated research, not results attributed to ERC AQUA.
+  items:
+    - title: HYD22 expedition dataset
+      type: Dataset
+      description: Data and sampling locations from the Hydrogen 2022 expedition to hydrogen-bearing springs in Italy.
+      links:
+        - label: Repository
+          url: https://github.com/giovannellilab/HYD22_project
+        - label: Dataset DOI
+          url: https://doi.org/10.5281/zenodo.12206958
+    - title: Hydrogen-based metabolic potential and community assembly in a candidate underground hydrogen storage reservoir
+      type: Associated research
+      description: Accompanying repository for the microbial diversity study; consult the repository for availability of data and scripts.
+      links:
+        - label: Repository
+          url: https://github.com/giovannellilab/Cascone_et_al_UHS_microbial_diversity
+    - title: Hydrogenotrophic metabolisms in the subsurface
+      type: Supporting data
+      description: Supporting material for the review of hydrogenotrophic metabolisms and implications for underground hydrogen storage and natural hydrogen prospecting.
+      links:
+        - label: Repository
+          url: https://github.com/giovannellilab/Cascone_et_al_2025-Hydrogenotrophy_UHS_review
+        - label: Dataset DOI
+          url: https://doi.org/10.5281/zenodo.21281432
+- id: infrastructure
+  title: AQUA research infrastructure
+  description: Open development of the project's software, communication and field-response resources.
+  items:
+    - title: AquaPulse
+      type: Research infrastructure
+      description: Earthquake monitoring and scientific fast-response infrastructure.
+      icon: /assets/img/software/pulse-symbol.svg
+      links:
+        - label: Repository
+          url: https://github.com/giovannellilab/AquaPulse
+        - label: PuLSE website
+          url: https://pulse.projectaqua.eu/
+    - title: AquaWebsite
+      type: Website source
+      description: Source code for the ERC AQUA website.
+      links:
+        - label: Repository
+          url: https://github.com/giovannellilab/AquaWebsite
+    - title: AquaBrand
+      type: Visual identity
+      description: AQUA's visual system and branding assets.
+      links:
+        - label: Repository
+          url: https://github.com/giovannellilab/AquaBrand
+- id: materials
+  title: AQUA datasets, talks and protocols
+  description: Data releases, public presentations and project-specific protocols.
+  items: []
+  empty: Materials will be added when public versions are available.

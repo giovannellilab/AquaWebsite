@@ -2,13 +2,18 @@
 layout: dispatch
 title: The Hydrogen Frontier Opens
 date: 2026-12-29 12:00:00 +0100
-category: Project
+category: Project Updates
 summary: "Why AQUA is asking whether microbial life has helped Earth retain its water."
 tags:
   - planetary water
   - hydrogen
   - coevolution
 full_feature: true
+author: AQUA
+image: /assets/img/posters/hero-geothermal.webp
+image_alt: "Terrestrial field scientist beneath a symbolic Earth"
+image_caption: "Conceptual AQUA illustration — not a photograph of an AQUA expedition."
+featured: true
 ---
 
 Earth has held on to liquid water for billions of years. Life has existed on Earth for much of that time, changing the chemistry of oceans, rocks and the atmosphere. Could it also have contributed to keeping water on our planet?
@@ -16,6 +21,8 @@ Earth has held on to liquid water for billions of years. Life has existed on Ear
 That is the question at the centre of AQUA, a research project funded by the European Research Council. We are particularly interested in hydrogen. Water contains hydrogen, and when hydrogen escapes a planet's atmosphere into space, part of its water inventory can ultimately be lost. Hydrogen is also produced within Earth's crust: water reacts with minerals, radiation splits water molecules, geological processes mobilise gases, and microorganisms themselves produce hydrogen.
 
 But other microorganisms consume it. For them, hydrogen is a source of electrons that can support metabolism. This capacity is ancient and widespread across life. Hydrogen oxidation can redirect hydrogen into other chemical forms and reactions, changing its availability for transport through rocks, fluids and the atmosphere. The magnitude of this effect over Earth's history remains an open question.
+
+{% include article-figure.html image="/assets/img/science/life-comparison.webp" alt="Illustration of hydrogen escape with and without microbial hydrogen cycling" caption="Original AQUA hypothesis schematic. The arrows depict qualitative pathways, not quantitative predictions." %}
 
 To test the idea we need to connect research at very different scales. We will develop ways to measure microbial hydrogen cycling, investigate natural systems in which hydrogen is produced and consumed, reconstruct the evolutionary history of the relevant enzymes, and translate these measurements into models of planetary water and redox evolution.
 

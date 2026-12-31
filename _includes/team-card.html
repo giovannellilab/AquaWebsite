@@ -20,6 +20,8 @@
     {% if member.role %}
       <p class="team-profile__meta">{{ member.role }}</p>
     {% endif %}
+    {% if member.work_packages and member.work_packages.size > 0 %}<p class="team-profile__meta">Work packages: {{ member.work_packages | join: ", " }}</p>{% endif %}
+    {% if member.research_interests %}<p>{{ member.research_interests }}</p>{% endif %}
     {% if member.background %}
       <p>{{ member.background }}</p>
     {% endif %}

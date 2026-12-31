@@ -1,6 +1,7 @@
 ---
 layout: default
 visual_mode: exploration
+expedition_plan: true
 title: Expeditions
 permalink: /expeditions/
 description: Fieldwork updates and sites for AQUA.
@@ -19,9 +20,14 @@ description: Fieldwork updates and sites for AQUA.
   <h2 id="field-sites-title">Field Sites</h2>
   <h3>Global Expedition Map</h3>
   <p>
-    Selected potential research regions identified in the AQUA proposal. The markers indicate broad geographical areas, not exact sampling locations or confirmed travel plans.
+    The map shows the broad research regions planned over AQUA’s five-year programme. These markers represent intended geographical areas, not precise sampling locations or confirmed travel dates. Actual campaigns will be identified separately as fieldwork progresses.
   </p>
   {% include global-expedition-map.html %}
+</section>
+
+<section class="campaign-register" aria-labelledby="campaigns-title"><h2 id="campaigns-title">AQUA campaigns</h2>
+{% assign campaigns = site.expeditions | sort: "date" | reverse %}
+{% if campaigns.size > 0 %}<ul>{% for campaign in campaigns %}<li><strong>{{ campaign.title }}</strong> · {{ campaign.status | capitalize }}{% if campaign.date %} · {{ campaign.date | date: "%B %Y" }}{% endif %}{% if campaign.dispatch_url %} · <a href="{{ campaign.dispatch_url | relative_url }}">Dispatch</a>{% endif %}{% if campaign.summary %}<p>{{ campaign.summary }}</p>{% endif %}</li>{% endfor %}</ul>{% else %}<p>AQUA fieldwork has not yet started. Confirmed and completed campaigns will be listed here as the project progresses.</p>{% endif %}
 </section>
 
 <section class="content-grid">

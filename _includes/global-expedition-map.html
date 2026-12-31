@@ -1,37 +1,40 @@
 {% assign sites = site.data.expedition_sites %}
-
 <div class="expedition-map">
-  <div class="expedition-map__frame">
-    <img class="expedition-map__basemap" src="{{ '/assets/img/world-equirectangular.svg' | relative_url }}" alt="" aria-hidden="true" width="4378" height="2435">
-
-    {% for site in sites %}
-      {% assign x = site.longitude | plus: 180 | times: 100 | divided_by: 360 %}
-      {% assign y = 90 | minus: site.latitude | times: 100 | divided_by: 180 %}
-      <div class="expedition-map__marker-wrap{% if x > 78 %} expedition-map__marker-wrap--right{% elsif x < 22 %} expedition-map__marker-wrap--left{% endif %}" style="--x: {{ x }}%; --y: {{ y }}%;">
-        {% if site.url %}
-          <a class="expedition-map__marker" href="{{ site.url | relative_url }}" aria-label="{{ site.name }}, {{ site.region }}, {{ site.country }}"></a>
-        {% else %}
-          <button class="expedition-map__marker" type="button" aria-label="{{ site.name }}, {{ site.region }}, {{ site.country }}"></button>
-        {% endif %}
-          <span class="expedition-map__tooltip">
-            <strong>{{ site.name }}</strong>
-            <span>{{ site.region }}, {{ site.country }}</span>
-            <span>{{ site.summary }}</span>
-            <em>{{ site.status }}</em>
-          </span>
+  <div class="map-status-key" aria-label="Map legend">
+    <span><i class="map-symbol map-symbol--planned"></i> Planned region</span>
+    <span><i class="map-symbol map-symbol--active"></i> Active campaign</span>
+    <span><i class="map-symbol map-symbol--completed"></i> Completed campaign</span>
+  </div>
+  <div class="expedition-map__frame map-geographic">
+    <img class="expedition-map__basemap" src="{{ '/assets/img/world-planned-regions.svg' | relative_url }}" alt="" aria-hidden="true" width="1800" height="900">
+    {% for region in sites %}
+      {% assign x = region.longitude | plus: 180.0 | times: 100.0 | divided_by: 360.0 %}
+      {% assign y = 90.0 | minus: region.latitude | times: 100.0 | divided_by: 180.0 %}
+      <div class="expedition-map__marker-wrap map-marker--{{ region.status }}{% if x > 78 %} expedition-map__marker-wrap--right{% elsif x < 22 %} expedition-map__marker-wrap--left{% endif %}" style="--x: {{ x }}%; --y: {{ y }}%;">
+        <a class="expedition-map__marker" href="#region-{{ region.id }}" aria-label="{{ region.name }}, {{ region.region }}, {{ region.status | capitalize }}"></a>
+        <span class="expedition-map__tooltip"><strong>{{ region.name }}</strong><span>{{ region.region }}, {{ region.country }}</span><span>{{ region.summary }}</span><em>{{ region.status | capitalize }} region</em></span>
       </div>
     {% endfor %}
+    {% for campaign in site.expeditions %}
+      {% if campaign.latitude and campaign.longitude and campaign.status != 'planned' %}
+      {% assign x = campaign.longitude | plus: 180.0 | times: 100.0 | divided_by: 360.0 %}
+      {% assign y = 90.0 | minus: campaign.latitude | times: 100.0 | divided_by: 180.0 %}
+      <div class="expedition-map__marker-wrap map-marker--{{ campaign.status }}" style="--x: {{ x }}%; --y: {{ y }}%;">
+        <a class="expedition-map__marker" href="#campaigns-title" aria-label="{{ campaign.title }}, {{ campaign.status }}"></a>
+        <span class="expedition-map__tooltip"><strong>{{ campaign.title }}</strong><em>{{ campaign.status | capitalize }}</em></span>
+      </div>
+      {% endif %}
+    {% endfor %}
   </div>
-
+  <p class="map-attribution">Natural Earth 1:110m · Equirectangular projection · Indicative boundaries and regional markers.</p>
   <div class="expedition-map__site-list" aria-label="Expedition site list">
-    {% for site in sites %}
-      <article class="expedition-map__site">
-        <h3>{{ site.name }}</h3>
-        <p class="dispatch-meta">{{ site.region }}, {{ site.country }}</p>
-        <p>{{ site.summary }}</p>
-        <p><strong>{{ site.status }}</strong></p>
+    {% for region in sites %}
+      <article class="expedition-map__site" id="region-{{ region.id }}">
+        <p class="eyebrow">Planned region</p>
+        <h3>{{ region.name }}</h3>
+        <p class="dispatch-meta">{{ region.region }}, {{ region.country }}</p>
+        <p>{{ region.summary }}</p>
       </article>
     {% endfor %}
   </div>
 </div>
-

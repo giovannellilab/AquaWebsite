@@ -1,34 +1,46 @@
 ---
 layout: default
 ---
-
-<article class="dispatch-page">
-  <header>
+<article class="magazine-article">
+  <a class="magazine-back" href="{{ '/dispatches/' | relative_url }}">← Dispatches from the Hydrogen Frontier</a>
+  <header class="magazine-article__header">
     <p class="eyebrow">{{ page.category }}</p>
     <h1>{{ page.title }}</h1>
-    <p class="dispatch-meta">
-      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>
-      <span>{{ page.category }}</span>
-    </p>
+    <p class="magazine-deck">{{ page.summary }}</p>
+    {% assign words = content | strip_html | number_of_words %}
+    {% assign minutes = words | divided_by: 200.0 | ceil | at_least: 1 %}
+    <p class="magazine-byline">{{ page.author | default: "AQUA" }} <span>·</span> <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time> <span>·</span> {{ minutes }} min read</p>
   </header>
-
-  {% if page.image and page.image != "" %}
-    <figure>
-      <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: '' | escape }}">
-      {% if page.image_caption %}<figcaption>{{ page.image_caption | escape }}</figcaption>{% endif %}
-    </figure>
+  {% if page.image %}
+  <figure class="magazine-article__hero">
+    <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | escape }}">
+    {% if page.image_caption %}<figcaption>{{ page.image_caption | escape }}</figcaption>{% endif %}
+  </figure>
   {% endif %}
-
-  <div class="dispatch-page__body">
-    {% assign article_text = content | strip_html | strip %}
-    {% if article_text == '' %}<p>{{ page.summary }}</p>{% else %}{{ content }}{% endif %}
+  <div class="magazine-prose">
+    {{ content }}
+    {% if page.references and page.references.size > 0 %}
+    <section class="magazine-references"><h2>References</h2><ol>{% for reference in page.references %}<li>{{ reference.citation }}{% if reference.url %}<br><a href="{{ reference.url | escape }}">{{ reference.url | escape }}</a>{% endif %}</li>{% endfor %}</ol></section>
+    {% endif %}
+    {% if page.related_outputs and page.related_outputs.size > 0 %}
+    <section class="magazine-references"><h2>Related research</h2><ul>{% for output in page.related_outputs %}<li><a href="{{ output.url | escape }}">{{ output.title }}</a></li>{% endfor %}</ul></section>
+    {% endif %}
+    {% if page.tags %}<p class="magazine-tags">{% for tag in page.tags %}<span>{{ tag }}</span>{% endfor %}</p>{% endif %}
   </div>
-
-  {% if page.tags %}
-    <p class="dispatch-tags" aria-label="Dispatch tags">
-      {% for tag in page.tags %}
-        <span>{{ tag }}</span>
+  {% assign related = site.dispatches | sort: "date" | reverse %}
+  <section class="magazine-related">
+    <h2>Continue reading</h2>
+    <div class="magazine-grid">
+      {% assign shown = 0 %}
+      {% for dispatch in related %}
+        {% if dispatch.url != page.url and shown < 3 %}
+        <article class="magazine-story">
+          {% if dispatch.image %}<a class="magazine-story__image" href="{{ dispatch.url | relative_url }}"><img src="{{ dispatch.image | relative_url }}" alt="{{ dispatch.image_alt | escape }}" loading="lazy"></a>{% endif %}
+          <div class="magazine-story__copy"><p class="eyebrow">{{ dispatch.category }}</p><h3><a href="{{ dispatch.url | relative_url }}">{{ dispatch.title }}</a></h3></div>
+        </article>
+        {% assign shown = shown | plus: 1 %}
+        {% endif %}
       {% endfor %}
-    </p>
-  {% endif %}
+    </div>
+  </section>
 </article>

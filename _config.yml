@@ -16,6 +16,8 @@ collections:
   dispatches:
     output: true
     permalink: /dispatches/:name/
+  expeditions:
+    output: false
 
 exclude:
   - vendor/
@@ -25,6 +27,7 @@ exclude:
   - Gemfile.lock
   - node_modules/
   - README.md
+  - CONTRIBUTING.md
 
 # Set to the approved AQUA PNG path only after the actual asset is added.
 aqua_logo: ""

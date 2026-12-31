@@ -43,7 +43,7 @@ jobs:
                   overflow: document.documentElement.scrollWidth > innerWidth + 2,
                   nav: getComputedStyle(document.querySelector('.site-nav')).display !== 'none',
                   badImages: [...document.images].filter(el=>el.complete && !el.naturalWidth).map(el=>el.src),
-                  map: (()=>{const el=document.querySelector('.expedition-map__frame');return el?Math.abs(el.clientWidth/el.clientHeight-4378.13/2434.94)<.03:true})()
+                  map: (()=>{const el=document.querySelector('.expedition-map__frame');return el?Math.abs(el.clientWidth/el.clientHeight-2)<.03:true})()
                 }));
                 if(result.overflow || result.nav !== (width>720) || result.badImages.length || !result.map) defects.push({width,file,...result});
                 if (width===390) {
