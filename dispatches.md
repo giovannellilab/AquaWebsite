@@ -38,15 +38,7 @@ editorial_magazine: true
   <div class="magazine-grid">
   {% for dispatch in dispatch_items %}
     {% if dispatch.url != featured.url %}
-      <article class="magazine-story" data-dispatch-category="{{ dispatch.category | escape }}">
-        {% if dispatch.image %}<a class="magazine-story__image" href="{{ dispatch.url | relative_url }}"><img src="{{ dispatch.image | relative_url }}" alt="{{ dispatch.image_alt | escape }}" loading="lazy"></a>{% endif %}
-        <div class="magazine-story__copy">
-          <p class="eyebrow">{{ dispatch.category }}</p>
-          <h3><a href="{{ dispatch.url | relative_url }}">{{ dispatch.title }}</a></h3>
-          <p>{{ dispatch.summary }}</p>
-          <p class="magazine-byline">{{ dispatch.author | default: "AQUA" }} <span>·</span> <time datetime="{{ dispatch.date | date_to_xmlschema }}">{{ dispatch.date | date: "%-d %b %Y" }}</time></p>
-        </div>
-      </article>
+      {% include magazine-story.html dispatch=dispatch %}
     {% endif %}
   {% endfor %}
   </div>

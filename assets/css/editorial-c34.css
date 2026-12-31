@@ -129,3 +129,22 @@
   .magazine-article__header h1 {font-size:clamp(3.2rem,11vw,5rem)}
   .map-geographic .expedition-map__marker {width:17px;height:17px;margin:1.5px}
 }
+
+/* Home: the same editorial cards, sized for the existing Dispatches/Join split. */
+.magazine-grid--home {grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0 0 16px}
+.magazine-grid--home .magazine-story {color:var(--navy);color-scheme:light}
+.magazine-grid--home .magazine-story:nth-child(3) {border-color:var(--orange)}
+.magazine-grid--home .magazine-story__copy {padding:16px}
+.magazine-grid--home .magazine-story h3 {font-size:clamp(1.7rem,2.4vw,2.6rem)}
+.magazine-grid--home .magazine-story__copy > p:not(.eyebrow):not(.magazine-byline) {font-size:.92rem;line-height:1.55}
+.magazine-grid--home a:focus-visible {outline-color:var(--ocean);outline-offset:-3px}
+@media (min-width:721px) and (max-width:1199px) {
+  .magazine-grid--home {grid-template-columns:1fr}
+  .magazine-grid--home .magazine-story {grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-content:stretch}
+  .magazine-grid--home .magazine-story__image {position:relative;aspect-ratio:auto;min-height:145px}
+  .magazine-grid--home .magazine-story__image img {position:absolute;inset:0}
+}
+@media (max-width:720px) {
+  .magazine-grid--home {grid-template-columns:1fr}
+  .magazine-grid--home .magazine-story h3 {font-size:2.2rem}
+}

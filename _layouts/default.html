@@ -12,7 +12,7 @@
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v=package-b-3">
     <link rel="stylesheet" href="{{ '/assets/css/creative.css' | relative_url }}?v=package-c-artwork">
     {% if page.editorial_catalogue or page.editorial_magazine or page.expedition_plan or page.collection == "dispatches" %}
-    <link rel="stylesheet" href="{{ '/assets/css/editorial-c34.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/editorial-c34.css' | relative_url }}?v=home-dispatches">
     {% endif %}
   </head>
   {% assign visual_mode = page.visual_mode | default: 'editorial' %}

@@ -1,0 +1,9 @@
+<article class="magazine-story" data-dispatch-category="{{ include.dispatch.category | escape }}">
+  {% if include.dispatch.image %}<a class="magazine-story__image" href="{{ include.dispatch.url | relative_url }}"><img src="{{ include.dispatch.image | relative_url }}" alt="{{ include.dispatch.image_alt | escape }}" loading="lazy"></a>{% endif %}
+  <div class="magazine-story__copy">
+    <p class="eyebrow">{{ include.dispatch.category }}</p>
+    <h3><a href="{{ include.dispatch.url | relative_url }}">{{ include.dispatch.title }}</a></h3>
+    <p>{{ include.dispatch.summary }}</p>
+    <p class="magazine-byline">{{ include.dispatch.author | default: "AQUA" }} <span>·</span> <time datetime="{{ include.dispatch.date | date_to_xmlschema }}">{{ include.dispatch.date | date: "%-d %b %Y" }}</time></p>
+  </div>
+</article>

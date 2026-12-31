@@ -1,6 +1,7 @@
 ---
 layout: default
 visual_mode: vision
+editorial_magazine: true
 title: Home
 description: AQUA investigates how microbial hydrogen oxidation modulates hydrogen escape and the long-term fate of planetary water.
 ---
@@ -105,9 +106,9 @@ description: AQUA investigates how microbial hydrogen oxidation modulates hydrog
     <p class="eyebrow">Dispatches</p>
     <h2>Dispatches from the Hydrogen Frontier</h2>
     {% assign latest_dispatches = site.dispatches | sort: "date" | reverse %}
-    <div class="dispatch-grid dispatch-grid--home" aria-label="Latest AQUA dispatches">
+    <div class="magazine-grid magazine-grid--home" aria-label="Latest AQUA dispatches">
       {% for dispatch in latest_dispatches limit: 3 %}
-        {% include dispatch-card.html dispatch=dispatch compact=true %}
+        {% include magazine-story.html dispatch=dispatch %}
       {% endfor %}
     </div>
     <p><a href="{{ '/dispatches/' | relative_url }}">All dispatches</a></p>
