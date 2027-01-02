@@ -13,7 +13,7 @@
 .archive-grid--two {grid-template-columns:repeat(2,minmax(0,1fr))}
 .archive-team-hero {margin-top:24px}
 .archive-team-hero img {aspect-ratio:2.15;object-position:center 55%}
-.team-profile__photo .photo-credit {color:var(--navy);padding:8px 0}
+.team-profile__photo .photo-credit {color:var(--cream);background:var(--navy);padding:8px 10px}
 .archive-inline {margin:32px 0}
 .magazine-article .archive-inline figcaption {padding:10px 12px;color:var(--cream);border:0}
 .magazine-feature__media {display:flex;flex-direction:column;min-width:0;background:var(--navy);color:var(--cream)}
@@ -25,3 +25,5 @@
 @media(min-width:1000px){.page-hero--team .archive-team-hero {max-width:900px}}
 @media(max-width:720px){.archive-grid {grid-template-columns:1fr 1fr;gap:12px}.archive-hero img,.archive-team-hero img {aspect-ratio:3/2}.archive-photo figcaption,.photo-credit {font-size:.76rem;padding:8px}}
 @media(max-width:480px){.archive-grid {grid-template-columns:1fr}}
+
+.archive-section > .eyebrow {color:#1b6d84}
