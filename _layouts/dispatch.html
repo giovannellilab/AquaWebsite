@@ -36,6 +36,7 @@ layout: default
         {% if dispatch.url != page.url and shown < 3 %}
         <article class="magazine-story">
           {% if dispatch.image %}<a class="magazine-story__image" href="{{ dispatch.url | relative_url }}"><img src="{{ dispatch.image | relative_url }}" alt="{{ dispatch.image_alt | escape }}" loading="lazy"></a>{% endif %}
+          {% if dispatch.image_credit %}<p class="photo-credit magazine-photo-credit">{{ dispatch.image_credit | escape }}</p>{% endif %}
           <div class="magazine-story__copy"><p class="eyebrow">{{ dispatch.category }}</p><h3><a href="{{ dispatch.url | relative_url }}">{{ dispatch.title }}</a></h3></div>
         </article>
         {% assign shown = shown | plus: 1 %}

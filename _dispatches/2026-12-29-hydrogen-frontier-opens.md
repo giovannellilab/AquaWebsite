@@ -10,10 +10,11 @@ tags:
   - coevolution
 full_feature: true
 author: AQUA
-image: /assets/img/posters/hero-geothermal.webp
+image: /assets/img/photography/aqua-archive-016-dscf7611.webp
 social_image: /assets/img/social/2026-12-29-hydrogen-frontier-opens.jpg
-image_alt: "Terrestrial field scientist beneath a symbolic Earth"
-image_caption: "Conceptual AQUA illustration — not a photograph of an AQUA expedition."
+image_alt: "Scientist beside steaming fumaroles"
+image_caption: "Scientist in a geothermal environment · CoEvolve archive · Jacopo Pasotti / ERC CoEvolve"
+image_credit: "CoEvolve archive · Jacopo Pasotti / ERC CoEvolve"
 featured: true
 ---
 
@@ -24,6 +25,8 @@ That is the question at the centre of AQUA, a research project funded by the Eur
 But other microorganisms consume it. For them, hydrogen is a source of electrons that can support metabolism. This capacity is ancient and widespread across life. Hydrogen oxidation can redirect hydrogen into other chemical forms and reactions, changing its availability for transport through rocks, fluids and the atmosphere. The magnitude of this effect over Earth's history remains an open question.
 
 {% include article-figure.html image="/assets/img/science/life-comparison.webp" alt="Illustration of hydrogen escape with and without microbial hydrogen cycling" caption="Original AQUA hypothesis schematic. The arrows depict qualitative pathways, not quantitative predictions." %}
+
+<figure class="archive-photo archive-inline"><img src="{{ '/assets/img/photography/aqua-archive-198-eolie-24.webp' | relative_url }}" alt="Gloved hands handling field sampling equipment" width="2000" height="1333" loading="lazy" decoding="async"><figcaption>Field sampling, Aeolian Islands, 2022 · CoEvolve archive · Jacopo Pasotti / ERC CoEvolve</figcaption></figure>
 
 To test the idea we need to connect research at very different scales. We will develop ways to measure microbial hydrogen cycling, investigate natural systems in which hydrogen is produced and consumed, reconstruct the evolutionary history of the relevant enzymes, and translate these measurements into models of planetary water and redox evolution.
 

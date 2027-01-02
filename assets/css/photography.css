@@ -1,0 +1,27 @@
+/* Authentic CoEvolve documentary photography. Keep archive credits visible. */
+.archive-photo {margin:0;min-width:0;background:var(--navy);color:var(--cream)}
+.archive-photo img {display:block;width:100%;height:auto;object-fit:cover}
+.archive-photo figcaption,.photo-credit {font:400 .78rem/1.5 var(--sans);margin:0;padding:9px 12px;overflow-wrap:anywhere}
+.archive-photo figcaption {color:var(--cream)}
+.archive-hero {margin-top:24px}
+.archive-hero img {aspect-ratio:2.1;object-position:50% 55%}
+.archive-section {margin:var(--section) 0}
+.archive-section > h2 {max-width:22ch;margin-bottom:12px}
+.archive-section > p:not(.eyebrow) {max-width:75ch}
+.archive-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:24px;align-items:start}
+.archive-grid img {aspect-ratio:3/2}
+.archive-grid--two {grid-template-columns:repeat(2,minmax(0,1fr))}
+.archive-team-hero {margin-top:24px}
+.archive-team-hero img {aspect-ratio:2.15;object-position:center 55%}
+.team-profile__photo .photo-credit {color:var(--navy);padding:8px 0}
+.archive-inline {margin:32px 0}
+.magazine-article .archive-inline figcaption {padding:10px 12px;color:var(--cream);border:0}
+.magazine-feature__media {display:flex;flex-direction:column;min-width:0;background:var(--navy);color:var(--cream)}
+.magazine-feature__media .magazine-feature__image {flex:1}
+.magazine-feature__media .magazine-feature__image img {height:100%;min-height:0;aspect-ratio:3/2}
+.magazine-photo-credit {color:var(--navy);background:var(--cream)}
+.magazine-feature .magazine-photo-credit {color:var(--cream);background:var(--navy)}
+.magazine-article__hero img {aspect-ratio:3/2}
+@media(min-width:1000px){.page-hero--team .archive-team-hero {max-width:900px}}
+@media(max-width:720px){.archive-grid {grid-template-columns:1fr 1fr;gap:12px}.archive-hero img,.archive-team-hero img {aspect-ratio:3/2}.archive-photo figcaption,.photo-credit {font-size:.76rem;padding:8px}}
+@media(max-width:480px){.archive-grid {grid-template-columns:1fr}}

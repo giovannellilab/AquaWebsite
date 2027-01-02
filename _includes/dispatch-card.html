@@ -12,6 +12,7 @@
     {% if dispatch.image and dispatch.image != "" %}
       <img class="dispatch-card__image" src="{{ dispatch.image | relative_url }}" alt="{{ dispatch.image_alt | default: '' | escape }}" loading="lazy">
     {% endif %}
+    {% if dispatch.image_credit %}<p class="photo-credit magazine-photo-credit">{{ dispatch.image_credit | escape }}</p>{% endif %}
     <p class="dispatch-meta">
       <time datetime="{{ dispatch.date | date_to_xmlschema }}">{{ dispatch.date | date: "%-d %b %Y" }}</time>
       <span>{{ dispatch.category }}</span>

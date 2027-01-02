@@ -23,7 +23,7 @@ editorial_magazine: true
 <div class="magazine-feed" data-dispatch-feed>
 {% if featured %}
   <article class="magazine-feature" data-dispatch-category="{{ featured.category | escape }}">
-    <a class="magazine-feature__image" href="{{ featured.url | relative_url }}">{% if featured.image %}<img src="{{ featured.image | relative_url }}" alt="{{ featured.image_alt | escape }}">{% endif %}</a>
+    <div class="magazine-feature__media"><a class="magazine-feature__image" href="{{ featured.url | relative_url }}">{% if featured.image %}<img src="{{ featured.image | relative_url }}" alt="{{ featured.image_alt | escape }}">{% endif %}</a>{% if featured.image_credit %}<p class="photo-credit magazine-photo-credit">{{ featured.image_credit | escape }}</p>{% endif %}</div>
     <div class="magazine-feature__copy">
       <p class="eyebrow">{{ featured.category }}</p>
       <h2><a href="{{ featured.url | relative_url }}">{{ featured.title }}</a></h2>

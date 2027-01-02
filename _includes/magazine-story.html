@@ -1,5 +1,6 @@
 <article class="magazine-story" data-dispatch-category="{{ include.dispatch.category | escape }}">
   {% if include.dispatch.image %}<a class="magazine-story__image" href="{{ include.dispatch.url | relative_url }}"><img src="{{ include.dispatch.image | relative_url }}" alt="{{ include.dispatch.image_alt | escape }}" loading="lazy"></a>{% endif %}
+  {% if include.dispatch.image_credit %}<p class="photo-credit magazine-photo-credit">{{ include.dispatch.image_credit | escape }}</p>{% endif %}
   <div class="magazine-story__copy">
     <p class="eyebrow">{{ include.dispatch.category }}</p>
     <h3><a href="{{ include.dispatch.url | relative_url }}">{{ include.dispatch.title }}</a></h3>

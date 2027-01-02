@@ -11,6 +11,7 @@ description: AQUA team members and collaborators.
   <p>
     AQUA brings together microbiology, geochemistry, evolutionary biology, planetary science and computational modelling to investigate life as a planetary force. Our research spans field expeditions, experimental microbiology and the reconstruction of processes that operate over geological time.
   </p>
+  <figure class="archive-photo archive-team-hero"><img src="{{ '/assets/img/photography/aqua-archive-005-dscf1107.webp' | relative_url }}" alt="Researchers gathered around a laptop outdoors" width="2000" height="1333" loading="eager" decoding="async"><figcaption>Collaborative fieldwork, 2023 · CoEvolve archive · Jacopo Pasotti / ERC CoEvolve</figcaption></figure>
 </section>
 
 {% assign pi_members = site.data.team_pi %}
@@ -76,3 +77,5 @@ description: AQUA team members and collaborators.
   </article>
   {% endif %}
 </section>
+
+<section class="archive-section" aria-labelledby="team-archive-title"><h2 id="team-archive-title">Science in the field</h2><p>Scenes from earlier CoEvolve research, illustrating the collaborative work behind AQUA. These photographs do not identify the current AQUA team.</p><div class="archive-grid archive-grid--two"><figure class="archive-photo "><img src="{{ '/assets/img/photography/aqua-archive-075-artico-3.webp' | relative_url }}" alt="Researchers working together on snow" width="2000" height="1333" loading="lazy" decoding="async"><figcaption>Svalbard, 2022 · CoEvolve archive · Jacopo Pasotti / ERC CoEvolve</figcaption></figure><figure class="archive-photo "><img src="{{ '/assets/img/photography/aqua-archive-231-iceland22-5.webp' | relative_url }}" alt="Researcher working at a laboratory bench" width="1500" height="1000" loading="lazy" decoding="async"><figcaption>Iceland, 2022 · CoEvolve archive · Jacopo Pasotti / ERC CoEvolve</figcaption></figure></div></section>

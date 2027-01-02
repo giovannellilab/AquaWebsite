@@ -7,7 +7,8 @@
 <article class="team-profile{{ variant_class }}">
   <div class="team-profile__photo">
     {% if member.photo %}
-      <img class="team-profile__image" src="{{ member.photo | relative_url }}" alt="{{ member.name }}">
+      <img class="team-profile__image" src="{{ member.photo | relative_url }}" alt="{{ member.photo_alt | default: member.name | escape }}">
+      {% if member.photo_caption %}<p class="photo-credit">{{ member.photo_caption | escape }}</p>{% endif %}
     {% else %}
       <div class="team-profile__image team-profile__placeholder" aria-hidden="true">
         <span>{{ member.name | slice: 0 }}</span>
